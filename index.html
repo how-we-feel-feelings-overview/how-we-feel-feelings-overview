@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
   <title>Emotions-Grid</title>
   <style>
     :root {
@@ -21,18 +21,22 @@
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       overflow: hidden;
       user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
     }
     #canvas {
       display: block;
       width: 100vw;
       height: 100vh;
       cursor: grab;
+      touch-action: none;
     }
     #canvas.dragging { cursor: grabbing; }
     .hud {
       position: fixed;
-      top: 14px;
-      left: 14px;
+      top: 12px;
+      left: 12px;
+      max-width: calc(100vw - 24px);
       display: flex;
       gap: 8px;
       align-items: center;
@@ -44,6 +48,7 @@
       z-index: 10;
       font-size: 13px;
       color: #090b0d;
+      touch-action: manipulation;
     }
     .hud input[type="search"] {
       background: rgba(255, 255, 255, 0.78);
@@ -75,6 +80,7 @@
       top: 14px;
       right: 14px;
       width: 340px;
+      max-width: calc(100vw - 28px);
       max-height: calc(100vh - 28px);
       overflow-y: auto;
       background: rgba(88, 95, 104, 0.96);
@@ -85,8 +91,20 @@
       display: none;
       color: #090b0d;
       user-select: text;
+      -webkit-user-select: text;
+      touch-action: pan-y;
     }
     #inspector.open { display: block; }
+    @media (max-width: 720px) {
+      #inspector {
+        top: auto;
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+        width: auto;
+        max-height: 52vh;
+      }
+    }
     #inspector .close-btn {
       float: right;
       background: transparent;
@@ -191,10 +209,18 @@
     const searchCountEl = document.getElementById("search-count");
     const langToggleBtn = document.getElementById("lang-toggle");
 
+    let dpr = Math.max(1, window.devicePixelRatio || 1);
     let width = Math.max(1, window.innerWidth);
     let height = Math.max(1, window.innerHeight);
-    canvas.width = width;
-    canvas.height = height;
+
+    function applyCanvasSize() {
+      dpr = Math.max(1, window.devicePixelRatio || 1);
+      width = Math.max(1, window.innerWidth);
+      height = Math.max(1, window.innerHeight);
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+    }
+    applyCanvasSize();
 
     let gridLang = "en";
 
@@ -226,6 +252,14 @@
     let clickedPoint = null;
     let selectedPoint = null;
     let downPos = { x: 0, y: 0 };
+
+    // Multi-Touch Pinch-to-Zoom Zustand
+    let pinchActive = false;
+    let pinchStartDist = 0;
+    let pinchStartZoom = 1;
+    let pinchStartWorldCenter = { x: 0, y: 0 };
+    let touchMovedDist = 0;
+    let touchStartSingle = null;
 
     let searchMatches = [];
     let searchMatchSet = new Set();
@@ -386,14 +420,18 @@
       openInspector(target, false);
       stopAnimation();
 
-      const inspectorWidth = inspector.classList.contains("open") ? 360 : 0;
+      const isMobile = width <= 720;
+      const inspectorWidth = !isMobile && inspector.classList.contains("open") ? 360 : 0;
+      const inspectorHeight = isMobile && inspector.classList.contains("open") ? height * 0.45 : 0;
       const availW = Math.max(200, width - inspectorWidth);
-      const targetZoom = Math.max(zoom, Math.min(1.8, Math.max(0.9, Math.min(availW / (CELL_W * 3.2), height / (CELL_H * 3.2)))));
+      const availH = Math.max(200, height - inspectorHeight);
+
+      const targetZoom = Math.max(zoom, Math.min(1.8, Math.max(0.9, Math.min(availW / (CELL_W * 3.2), availH / (CELL_H * 3.2)))));
       const centerWx = target.cellX + CELL_W * 0.5;
       const centerWy = target.cellY + CELL_H * 0.5;
 
       const targetCamX = availW * 0.5 - centerWx * targetZoom;
-      const targetCamY = height * 0.5 - centerWy * targetZoom;
+      const targetCamY = availH * 0.5 - centerWy * targetZoom;
 
       const startZoom = zoom;
       const startCamX = camX;
@@ -597,6 +635,7 @@
     }
 
     function render() {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, width, height);
       ctx.save();
       ctx.translate(camX, camY);
@@ -687,6 +726,102 @@
       canvas.classList.remove("dragging");
     });
 
+    function getTouchDistance(t1, t2) {
+      return Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+    }
+
+    function getTouchCenter(t1, t2) {
+      return {
+        x: (t1.clientX + t2.clientX) * 0.5,
+        y: (t1.clientY + t2.clientY) * 0.5,
+      };
+    }
+
+    canvas.addEventListener("touchstart", (e) => {
+      e.preventDefault();
+      stopAnimation();
+
+      if (e.touches.length >= 2) {
+        pinchActive = true;
+        isPanning = false;
+        clickedPoint = null;
+        const t1 = e.touches[0];
+        const t2 = e.touches[1];
+        const center = getTouchCenter(t1, t2);
+        pinchStartDist = Math.max(10, getTouchDistance(t1, t2));
+        pinchStartZoom = zoom;
+        pinchStartWorldCenter = screenToWorld(center.x, center.y);
+        touchMovedDist = 20;
+      } else if (e.touches.length === 1) {
+        const t = e.touches[0];
+        pinchActive = false;
+        isPanning = true;
+        touchMovedDist = 0;
+        touchStartSingle = { x: t.clientX, y: t.clientY };
+        panStartX = t.clientX - camX;
+        panStartY = t.clientY - camY;
+        const w = screenToWorld(t.clientX, t.clientY);
+        clickedPoint = findPointAt(w.x, w.y);
+      }
+    }, { passive: false });
+
+    canvas.addEventListener("touchmove", (e) => {
+      e.preventDefault();
+
+      if (e.touches.length >= 2) {
+        const t1 = e.touches[0];
+        const t2 = e.touches[1];
+        const center = getTouchCenter(t1, t2);
+        const dist = Math.max(10, getTouchDistance(t1, t2));
+
+        if (!pinchActive) {
+          pinchActive = true;
+          isPanning = false;
+          pinchStartDist = dist;
+          pinchStartZoom = zoom;
+          pinchStartWorldCenter = screenToWorld(center.x, center.y);
+        }
+
+        const nextZoom = Math.max(0.2, Math.min(4.0, pinchStartZoom * (dist / pinchStartDist)));
+        zoom = nextZoom;
+        camX = center.x - pinchStartWorldCenter.x * zoom;
+        camY = center.y - pinchStartWorldCenter.y * zoom;
+        touchMovedDist += 10;
+        scheduleRender();
+      } else if (e.touches.length === 1 && isPanning && !pinchActive) {
+        const t = e.touches[0];
+        if (touchStartSingle) {
+          touchMovedDist = Math.max(
+            touchMovedDist,
+            Math.hypot(t.clientX - touchStartSingle.x, t.clientY - touchStartSingle.y)
+          );
+        }
+        camX = t.clientX - panStartX;
+        camY = t.clientY - panStartY;
+        scheduleRender();
+      }
+    }, { passive: false });
+
+    canvas.addEventListener("touchend", (e) => {
+      e.preventDefault();
+      if (e.touches.length === 0) {
+        if (!pinchActive && clickedPoint && touchMovedDist < 12) {
+          openInspector(clickedPoint, false);
+        }
+        pinchActive = false;
+        isPanning = false;
+        clickedPoint = null;
+        touchStartSingle = null;
+      } else if (e.touches.length === 1) {
+        pinchActive = false;
+        const t = e.touches[0];
+        isPanning = true;
+        panStartX = t.clientX - camX;
+        panStartY = t.clientY - camY;
+        touchStartSingle = { x: t.clientX, y: t.clientY };
+      }
+    }, { passive: false });
+
     canvas.addEventListener("wheel", (e) => {
       e.preventDefault();
       const factor = e.deltaY < 0 ? 1.12 : 0.89;
@@ -703,10 +838,7 @@
     };
 
     window.addEventListener("resize", () => {
-      width = Math.max(1, window.innerWidth);
-      height = Math.max(1, window.innerHeight);
-      canvas.width = width;
-      canvas.height = height;
+      applyCanvasSize();
       scheduleRender();
     });
 
