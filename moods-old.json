@@ -1,0 +1,1916 @@
+[
+  {
+    "id": "abandoned",
+    "title": "Abandoned",
+    "description": "feeling left behind and not considered, wanted, or cared about",
+    "image": "images/abandoned.png"
+  },
+  {
+    "id": "absorbed",
+    "title": "Absorbed",
+    "description": "fully focused and interested",
+    "image": "images/absorbed.png"
+  },
+  {
+    "id": "abused",
+    "title": "Abused",
+    "description": "experiencing cruel or unjust treatment",
+    "image": "images/abused.png"
+  },
+  {
+    "id": "accepted",
+    "title": "Accepted",
+    "description": "feeling acknowledged and seen",
+    "image": "images/accepted.png"
+  },
+  {
+    "id": "accomplished",
+    "title": "Accomplished",
+    "description": "feeling effective and successful",
+    "image": "images/accomplished.png"
+  },
+  {
+    "id": "adoring",
+    "title": "Adoring",
+    "description": "feeling a deep love or respect for something or someone",
+    "image": "images/adoring.png"
+  },
+  {
+    "id": "affectionate",
+    "title": "Affectionate",
+    "description": "feeling or showing fondness",
+    "image": "images/affectionate.png"
+  },
+  {
+    "id": "afraid",
+    "title": "Afraid",
+    "description": "experiencing fear or threat",
+    "image": "images/afraid.png"
+  },
+  {
+    "id": "agitated",
+    "title": "Agitated",
+    "description": "very troubled and restless",
+    "image": "images/agitated.png"
+  },
+  {
+    "id": "alarmed",
+    "title": "Alarmed",
+    "description": "a sense of urgent fear or concern",
+    "image": "images/alarmed.png"
+  },
+  {
+    "id": "alert",
+    "title": "Alert",
+    "description": "feeling awake and focused",
+    "image": "images/alert.png"
+  },
+  {
+    "id": "alienated",
+    "title": "Alienated",
+    "description": "feeling like you have been made a stranger to others, like they have no feelings or affection towards you",
+    "image": "images/alienated.png"
+  },
+  {
+    "id": "alive",
+    "title": "Alive",
+    "description": "filled with energy and vitality",
+    "image": "images/alive.png"
+  },
+  {
+    "id": "amazed",
+    "title": "Amazed",
+    "description": "feeling lost in wonder about a particular event",
+    "image": "images/amazed.png"
+  },
+  {
+    "id": "ambivalent",
+    "title": "Ambivalent",
+    "description": "having contradictory attitudes or feelings about something",
+    "image": "images/ambivalent.png"
+  },
+  {
+    "id": "amused",
+    "title": "Amused",
+    "description": "finding something funny or entertaining",
+    "image": "images/amused.png"
+  },
+  {
+    "id": "angry",
+    "title": "Angry",
+    "description": "strongly bothered about a perceived injustice",
+    "image": "images/angry.png"
+  },
+  {
+    "id": "anguished",
+    "title": "Anguished",
+    "description": "experiencing severe physiological pain or suffering",
+    "image": "images/anguished.png"
+  },
+  {
+    "id": "annoyed",
+    "title": "Annoyed",
+    "description": "bothered by something displeasing or uncomfortable",
+    "image": "images/annoyed.png"
+  },
+  {
+    "id": "anxious",
+    "title": "Anxious",
+    "description": "worried and uneasy about an uncertain outcome",
+    "image": "images/anxious.png"
+  },
+  {
+    "id": "apathetic",
+    "title": "Apathetic",
+    "description": "lacking enthusiasm or interest",
+    "image": "images/apathetic.png"
+  },
+  {
+    "id": "appreciated",
+    "title": "Appreciated",
+    "description": "feeling recognized and worthy",
+    "image": "images/appreciated.png"
+  },
+  {
+    "id": "apprehensive",
+    "title": "Apprehensive",
+    "description": "unease and worry about something that might happen",
+    "image": "images/apprehensive.png"
+  },
+  {
+    "id": "ashamed",
+    "title": "Ashamed",
+    "description": "feeling lower self-worth as a result of who you are or what you did",
+    "image": "images/ashamed.png"
+  },
+  {
+    "id": "astonished",
+    "title": "Astonished",
+    "description": "greatly surprised or impressed",
+    "image": "images/astonished.png"
+  },
+  {
+    "id": "at_ease",
+    "title": "At ease",
+    "description": "feeling content and comfortable",
+    "image": "images/at_ease.png"
+  },
+  {
+    "id": "attentive",
+    "title": "Attentive",
+    "description": "focused on what you're doing",
+    "image": "images/attentive.png"
+  },
+  {
+    "id": "avoidant",
+    "title": "Avoidant",
+    "description": "unwilling to face or engage with someone or something",
+    "image": "images/avoidant.png"
+  },
+  {
+    "id": "awe",
+    "title": "Awe",
+    "description": "feeling like you are in the presence of something vast",
+    "image": "images/awe.png"
+  },
+  {
+    "id": "balanced",
+    "title": "Balanced",
+    "description": "feeling stable and satisfied",
+    "image": "images/balanced.png"
+  },
+  {
+    "id": "bereft",
+    "title": "Bereft",
+    "description": "suffering a loss of someone or something",
+    "image": "images/bereft.png"
+  },
+  {
+    "id": "betrayed",
+    "title": "Betrayed",
+    "description": "feeling hurt when someone breaks your trust",
+    "image": "images/betrayed.png"
+  },
+  {
+    "id": "bleh",
+    "title": "Bleh",
+    "description": "feeling indifference or mild discomfort",
+    "image": "images/bleh.png"
+  },
+  {
+    "id": "blessed",
+    "title": "Blessed",
+    "description": "feeling thankful and fortunate for what you have",
+    "image": "images/blessed.png"
+  },
+  {
+    "id": "blissful",
+    "title": "Blissful",
+    "description": "feeling full of joy",
+    "image": "images/blissful.png"
+  },
+  {
+    "id": "blue",
+    "title": "Blue",
+    "description": "feeling sad, gloom, or dispirited",
+    "image": "images/blue.png"
+  },
+  {
+    "id": "bored",
+    "title": "Bored",
+    "description": "lacking interest in something or someone",
+    "image": "images/bored.png"
+  },
+  {
+    "id": "brooding",
+    "title": "Brooding",
+    "description": "preoccupied with depressing or painful thoughts",
+    "image": "images/brooding.png"
+  },
+  {
+    "id": "buoyant",
+    "title": "Buoyant",
+    "description": "feeling cheerful and lively",
+    "image": "images/buoyant.png"
+  },
+  {
+    "id": "burdened",
+    "title": "Burdened",
+    "description": "feeling encumbered by and responsible for something or someone",
+    "image": "images/burdened.png"
+  },
+  {
+    "id": "burned_out",
+    "title": "Burned out",
+    "description": "feeling exhausted from ongoing stress",
+    "image": "images/burned_out.png"
+  },
+  {
+    "id": "calm",
+    "title": "Calm",
+    "description": "feeling free of stress, agitation, and worry",
+    "image": "images/calm.png"
+  },
+  {
+    "id": "cancelled",
+    "title": "Cancelled",
+    "description": "feeling cast out because of a perceived offense",
+    "image": "images/cancelled.png"
+  },
+  {
+    "id": "carefree",
+    "title": "Carefree",
+    "description": "feeling free of worry and lighthearted",
+    "image": "images/carefree.png"
+  },
+  {
+    "id": "challenged",
+    "title": "Challenged",
+    "description": "feeling pushed to reach a higher goal",
+    "image": "images/challenged.png"
+  },
+  {
+    "id": "chatty",
+    "title": "Chatty",
+    "description": "feeling like talking in a friendly, informal way",
+    "image": "images/chatty.png"
+  },
+  {
+    "id": "cheerful",
+    "title": "Cheerful",
+    "description": "full of happy feelings",
+    "image": "images/cheerful.png"
+  },
+  {
+    "id": "chill",
+    "title": "Chill",
+    "description": "feeling relaxed and easygoing",
+    "image": "images/chill.png"
+  },
+  {
+    "id": "clear",
+    "title": "Clear",
+    "description": "the feeling that you can perceive, understand, or interpret events or situations you are facing",
+    "image": "images/clear.png"
+  },
+  {
+    "id": "comfortable",
+    "title": "Comfortable",
+    "description": "feeling reassured both in mind and body",
+    "image": "images/comfortable.png"
+  },
+  {
+    "id": "compassionate",
+    "title": "Compassionate",
+    "description": "showing care and concern for someone",
+    "image": "images/compassionate.png"
+  },
+  {
+    "id": "competent",
+    "title": "Competent",
+    "description": "feeling capable of doing something successfully",
+    "image": "images/competent.png"
+  },
+  {
+    "id": "concerned",
+    "title": "Concerned",
+    "description": "wondering if someone or something is okay",
+    "image": "images/concerned.png"
+  },
+  {
+    "id": "confident",
+    "title": "Confident",
+    "description": "feeling sure of yourself",
+    "image": "images/confident.png"
+  },
+  {
+    "id": "conflicted",
+    "title": "Conflicted",
+    "description": "having mutually inconsistent feelings about something",
+    "image": "images/conflicted.png"
+  },
+  {
+    "id": "confused",
+    "title": "Confused",
+    "description": "feeling unable to make sense of something",
+    "image": "images/confused.png"
+  },
+  {
+    "id": "connected",
+    "title": "Connected",
+    "description": "feeling close to someone or part of a community",
+    "image": "images/connected.png"
+  },
+  {
+    "id": "contemplative",
+    "title": "Contemplative",
+    "description": "a reflective and thoughtful state, usually for a prolonged time",
+    "image": "images/contemplative.png"
+  },
+  {
+    "id": "contempt",
+    "title": "Contempt",
+    "description": "feeling a combination of anger and disgust",
+    "image": "images/contempt.png"
+  },
+  {
+    "id": "content",
+    "title": "Content",
+    "description": "feeling complete and like you are enough",
+    "image": "images/content.png"
+  },
+  {
+    "id": "copacetic",
+    "title": "Copacetic",
+    "description": "feeling agreeable and free of problems",
+    "image": "images/copacetic.png"
+  },
+  {
+    "id": "crushed",
+    "title": "Crushed",
+    "description": "overwhelmingly disappointed or let down",
+    "image": "images/crushed.png"
+  },
+  {
+    "id": "curious",
+    "title": "Curious",
+    "description": "interested in learning something",
+    "image": "images/curious.png"
+  },
+  {
+    "id": "dazed",
+    "title": "Dazed",
+    "description": "feeling you are unable to think or react",
+    "image": "images/dazed.png"
+  },
+  {
+    "id": "dead_inside",
+    "title": "Dead inside",
+    "description": "depressed to the point of feeling you've lost your spirit or soul",
+    "image": "images/dead_inside.png"
+  },
+  {
+    "id": "defeated",
+    "title": "Defeated",
+    "description": "feeling demoralized or overcome by adversity",
+    "image": "images/defeated.png"
+  },
+  {
+    "id": "deficient",
+    "title": "Deficient",
+    "description": "feeling inadequate or like you lack a desired quality",
+    "image": "images/deficient.png"
+  },
+  {
+    "id": "dejected",
+    "title": "Dejected",
+    "description": "feeling unhappy, low in spirits",
+    "image": "images/dejected.png"
+  },
+  {
+    "id": "delighted",
+    "title": "Delighted",
+    "description": "feeling lifted by joy",
+    "image": "images/delighted.png"
+  },
+  {
+    "id": "depressed",
+    "title": "Depressed",
+    "description": "extremely unhappy and dispirited",
+    "image": "images/depressed.png"
+  },
+  {
+    "id": "desire",
+    "title": "Desire",
+    "description": "wishing or longing for something or someone",
+    "image": "images/desire.png"
+  },
+  {
+    "id": "desolate",
+    "title": "Desolate",
+    "description": "feeling bleak and miserable",
+    "image": "images/desolate.png"
+  },
+  {
+    "id": "despair",
+    "title": "Despair",
+    "description": "a feeling of complete hopelessness",
+    "image": "images/despair.png"
+  },
+  {
+    "id": "determined",
+    "title": "Determined",
+    "description": "knowing what you want and not letting anything stand in the way",
+    "image": "images/determined.png"
+  },
+  {
+    "id": "disappointed",
+    "title": "Disappointed",
+    "description": "sad because your expectations were not met",
+    "image": "images/disappointed.png"
+  },
+  {
+    "id": "discombobulated",
+    "title": "Discombobulated",
+    "description": "thrown into a state of confusion or uncertainty",
+    "image": "images/discombobulated.png"
+  },
+  {
+    "id": "discomfort",
+    "title": "Discomfort",
+    "description": "feeling of unease or pain",
+    "image": "images/discomfort.png"
+  },
+  {
+    "id": "disconnected",
+    "title": "Disconnected",
+    "description": "feeling separate from others",
+    "image": "images/disconnected.png"
+  },
+  {
+    "id": "discontented",
+    "title": "Discontented",
+    "description": "dissatisfied with your circumstances",
+    "image": "images/discontented.png"
+  },
+  {
+    "id": "discouraged",
+    "title": "Discouraged",
+    "description": "feeling a loss of confidence and enthusiasm",
+    "image": "images/discouraged.png"
+  },
+  {
+    "id": "disenchanted",
+    "title": "Disenchanted",
+    "description": "feeling let down by someone or something you once admired",
+    "image": "images/disenchanted.png"
+  },
+  {
+    "id": "disengaged",
+    "title": "Disengaged",
+    "description": "feeling like you cannot focus; disinterested",
+    "image": "images/disengaged.png"
+  },
+  {
+    "id": "disgraced",
+    "title": "Disgraced",
+    "description": "suffering from a loss of a good reputation",
+    "image": "images/disgraced.png"
+  },
+  {
+    "id": "disgruntled",
+    "title": "Disgruntled",
+    "description": "feeling annoyed and disappointed",
+    "image": "images/disgruntled.png"
+  },
+  {
+    "id": "disgusted",
+    "title": "Disgusted",
+    "description": "feeling a strong dislike of someone or something",
+    "image": "images/disgusted.png"
+  },
+  {
+    "id": "disheartened",
+    "title": "Disheartened",
+    "description": "loss of resolve or determination",
+    "image": "images/disheartened.png"
+  },
+  {
+    "id": "disillusioned",
+    "title": "Disillusioned",
+    "description": "disappointed in someone who has not lived up to your belief in them",
+    "image": "images/disillusioned.png"
+  },
+  {
+    "id": "dispirited",
+    "title": "Dispirited",
+    "description": "having lost enthusiasm and hope",
+    "image": "images/dispirited.png"
+  },
+  {
+    "id": "displeased",
+    "title": "Displeased",
+    "description": "feeling unhappy, dissatisfied, or disapproving",
+    "image": "images/displeased.png"
+  },
+  {
+    "id": "disrespected",
+    "title": "Disrespected",
+    "description": "not being treated as if your ideas and feelings matter",
+    "image": "images/disrespected.png"
+  },
+  {
+    "id": "dissatisfied",
+    "title": "Dissatisfied",
+    "description": "unhappy with someone or something",
+    "image": "images/dissatisfied.png"
+  },
+  {
+    "id": "distracted",
+    "title": "Distracted",
+    "description": "feeling diverted or far away from the present focus",
+    "image": "images/distracted.png"
+  },
+  {
+    "id": "distressed",
+    "title": "Distressed",
+    "description": "feeling unwell and agitated physiologically, can have different causes (emotional pain, threat, loss, etc.)",
+    "image": "images/distressed.png"
+  },
+  {
+    "id": "down",
+    "title": "Down",
+    "description": "feeling sad and like you have little energy",
+    "image": "images/down.png"
+  },
+  {
+    "id": "dread",
+    "title": "Dread",
+    "description": "anxiety because of expecting something unpleasant or upsetting",
+    "image": "images/dread.png"
+  },
+  {
+    "id": "dumbfounded",
+    "title": "Dumbfounded",
+    "description": "being speechless with shock",
+    "image": "images/dumbfounded.png"
+  },
+  {
+    "id": "dysregulated",
+    "title": "Dysregulated",
+    "description": "feeling you can't steady your emotions",
+    "image": "images/dysregulated.png"
+  },
+  {
+    "id": "eager",
+    "title": "Eager",
+    "description": "impatiently wanting to do or get something",
+    "image": "images/eager.png"
+  },
+  {
+    "id": "ecstatic",
+    "title": "Ecstatic",
+    "description": "feeling the greatest amount of joy or happiness",
+    "image": "images/ecstatic.png"
+  },
+  {
+    "id": "elated",
+    "title": "Elated",
+    "description": "very joyful, proud, or enthusiastic",
+    "image": "images/elated.png"
+  },
+  {
+    "id": "embarrassed",
+    "title": "Embarrassed",
+    "description": "self-conscious and uncomfortable about how you think others are perceiving you",
+    "image": "images/embarrassed.png"
+  },
+  {
+    "id": "empathetic",
+    "title": "Empathetic",
+    "description": "understanding and temporarily sharing the feelings of someone else, whether positive or negative (e.g., sharing in happiness or sorrow)",
+    "image": "images/empathetic.png"
+  },
+  {
+    "id": "empowered",
+    "title": "Empowered",
+    "description": "feeling stronger or more confident due to someone or something that happened",
+    "image": "images/empowered.png"
+  },
+  {
+    "id": "empty",
+    "title": "Empty",
+    "description": "lacking meaning or connection",
+    "image": "images/empty.png"
+  },
+  {
+    "id": "enchanted",
+    "title": "Enchanted",
+    "description": "filled with delight",
+    "image": "images/enchanted.png"
+  },
+  {
+    "id": "encouraged",
+    "title": "Encouraged",
+    "description": "feeling supported and hopeful with a sense of increasing confidence",
+    "image": "images/encouraged.png"
+  },
+  {
+    "id": "energized",
+    "title": "Energized",
+    "description": "feeling like you are wide awake and ready to get up and go",
+    "image": "images/energized.png"
+  },
+  {
+    "id": "engaged",
+    "title": "Engaged",
+    "description": "paying full attention or participating fully in something",
+    "image": "images/engaged.png"
+  },
+  {
+    "id": "engrossed",
+    "title": "Engrossed",
+    "description": "fully focused on someone or something",
+    "image": "images/engrossed.png"
+  },
+  {
+    "id": "enjoyment",
+    "title": "Enjoyment",
+    "description": "taking pleasure in an activity or a moment",
+    "image": "images/enjoyment.png"
+  },
+  {
+    "id": "enraged",
+    "title": "Enraged",
+    "description": "made furious by something; filled with extreme anger",
+    "image": "images/enraged.png"
+  },
+  {
+    "id": "enraptured",
+    "title": "Enraptured",
+    "description": "something that gives you great pleasure or joy",
+    "image": "images/enraptured.png"
+  },
+  {
+    "id": "enthralled",
+    "title": "Enthralled",
+    "description": "feeling delighted and captivated by something",
+    "image": "images/enthralled.png"
+  },
+  {
+    "id": "enthusiastic",
+    "title": "Enthusiastic",
+    "description": "highly interested in an idea or activity",
+    "image": "images/enthusiastic.png"
+  },
+  {
+    "id": "envious",
+    "title": "Envious",
+    "description": "feelings of desire for something that someone else has",
+    "image": "images/envious.png"
+  },
+  {
+    "id": "euphoric",
+    "title": "Euphoric",
+    "description": "intense happiness and a sense of wellbeing",
+    "image": "images/euphoric.png"
+  },
+  {
+    "id": "even_tempered",
+    "title": "Even-tempered",
+    "description": "feeling centered and balanced, not easily annoyed or angered",
+    "image": "images/even_tempered.png"
+  },
+  {
+    "id": "exasperated",
+    "title": "Exasperated",
+    "description": "experiencing intense irritation",
+    "image": "images/exasperated.png"
+  },
+  {
+    "id": "excited",
+    "title": "Excited",
+    "description": "enthusiastic about something in the future",
+    "image": "images/excited.png"
+  },
+  {
+    "id": "excluded",
+    "title": "Excluded",
+    "description": "feeling left out and unwanted from a desired group",
+    "image": "images/excluded.png"
+  },
+  {
+    "id": "exhausted",
+    "title": "Exhausted",
+    "description": "feeling depleted of all energy",
+    "image": "images/exhausted.png"
+  },
+  {
+    "id": "exhilarated",
+    "title": "Exhilarated",
+    "description": "in high spirits; cheerful and invigorated",
+    "image": "images/exhilarated.png"
+  },
+  {
+    "id": "fascinated",
+    "title": "Fascinated",
+    "description": "strongly attracted and interested in something",
+    "image": "images/fascinated.png"
+  },
+  {
+    "id": "fatigued",
+    "title": "Fatigued",
+    "description": "feeling physically drained",
+    "image": "images/fatigued.png"
+  },
+  {
+    "id": "flabbergasted",
+    "title": "Flabbergasted",
+    "description": "feeling intense surprise or shock",
+    "image": "images/flabbergasted.png"
+  },
+  {
+    "id": "focused",
+    "title": "Focused",
+    "description": "engaged in only one idea or activity",
+    "image": "images/focused.png"
+  },
+  {
+    "id": "fomo",
+    "title": "Fomo",
+    "description": "fear of missing out",
+    "image": "images/fomo.png"
+  },
+  {
+    "id": "foolish",
+    "title": "Foolish",
+    "description": "feeling self-conscious after doing something unwise",
+    "image": "images/foolish.png"
+  },
+  {
+    "id": "forlorn",
+    "title": "Forlorn",
+    "description": "feeling both sad and alone",
+    "image": "images/forlorn.png"
+  },
+  {
+    "id": "fragile",
+    "title": "Fragile",
+    "description": "feeling delicate and like you could easily break",
+    "image": "images/fragile.png"
+  },
+  {
+    "id": "frazzled",
+    "title": "Frazzled",
+    "description": "feeling exhausted, disorganized, and emotionally frayed",
+    "image": "images/frazzled.png"
+  },
+  {
+    "id": "frightened",
+    "title": "Frightened",
+    "description": "afraid or fearful",
+    "image": "images/frightened.png"
+  },
+  {
+    "id": "frozen",
+    "title": "Frozen",
+    "description": "feeling you cannot act due to overwhelming anxiety or fear",
+    "image": "images/frozen.png"
+  },
+  {
+    "id": "frustrated",
+    "title": "Frustrated",
+    "description": "upset because you cannot do something you want to do",
+    "image": "images/frustrated.png"
+  },
+  {
+    "id": "fulfilled",
+    "title": "Fulfilled",
+    "description": "feeling like you have accomplished important personal goals or have become the person you want to be",
+    "image": "images/fulfilled.png"
+  },
+  {
+    "id": "furious",
+    "title": "Furious",
+    "description": "full of extreme or wild anger",
+    "image": "images/furious.png"
+  },
+  {
+    "id": "gaslit",
+    "title": "Gaslit",
+    "description": "feeling manipulated by someone second guessing your reality",
+    "image": "images/gaslit.png"
+  },
+  {
+    "id": "ghosted",
+    "title": "Ghosted",
+    "description": "being cut off from all communication without explanation",
+    "image": "images/ghosted.png"
+  },
+  {
+    "id": "glad",
+    "title": "Glad",
+    "description": "feeling pleased, satisfied, or grateful",
+    "image": "images/glad.png"
+  },
+  {
+    "id": "glowing",
+    "title": "Glowing",
+    "description": "very enthusiastic and joyful",
+    "image": "images/glowing.png"
+  },
+  {
+    "id": "glum",
+    "title": "Glum",
+    "description": "feeling displeased; pessimistic about future events",
+    "image": "images/glum.png"
+  },
+  {
+    "id": "good",
+    "title": "Good",
+    "description": "feeling positive, like things are just fine",
+    "image": "images/good.png"
+  },
+  {
+    "id": "goofy",
+    "title": "Goofy",
+    "description": "feeling silly and playful",
+    "image": "images/goofy.png"
+  },
+  {
+    "id": "grateful",
+    "title": "Grateful",
+    "description": "appreciative of something or someone",
+    "image": "images/grateful.png"
+  },
+  {
+    "id": "grief",
+    "title": "Grief",
+    "description": "experiencing distress when losing someone or something important",
+    "image": "images/grief.png"
+  },
+  {
+    "id": "groggy",
+    "title": "Groggy",
+    "description": "sleepy, drowsy, confused, and slow to react",
+    "image": "images/groggy.png"
+  },
+  {
+    "id": "grounded",
+    "title": "Grounded",
+    "description": "mentally and emotionally stable, as if you are realistically assessing the moment",
+    "image": "images/grounded.png"
+  },
+  {
+    "id": "grumpy",
+    "title": "Grumpy",
+    "description": "feeling bad-tempered and easily annoyed",
+    "image": "images/grumpy.png"
+  },
+  {
+    "id": "guilty",
+    "title": "Guilty",
+    "description": "feeling responsible for a specific wrongdoing",
+    "image": "images/guilty.png"
+  },
+  {
+    "id": "happy",
+    "title": "Happy",
+    "description": "very pleased and filled with joy",
+    "image": "images/happy.png"
+  },
+  {
+    "id": "hate",
+    "title": "Hate",
+    "description": "intense dislike for something or someone",
+    "image": "images/hate.png"
+  },
+  {
+    "id": "heard",
+    "title": "Heard",
+    "description": "feeling listened to",
+    "image": "images/heard.png"
+  },
+  {
+    "id": "heartbroken",
+    "title": "Heartbroken",
+    "description": "suffering from overwhelming distress usually when losing a relationship",
+    "image": "images/heartbroken.png"
+  },
+  {
+    "id": "helpless",
+    "title": "Helpless",
+    "description": "feeling like there's nothing you can do",
+    "image": "images/helpless.png"
+  },
+  {
+    "id": "hesitant",
+    "title": "Hesitant",
+    "description": "unsure or slow in thinking, acting, or speaking",
+    "image": "images/hesitant.png"
+  },
+  {
+    "id": "hollow",
+    "title": "Hollow",
+    "description": "feeling that something is missing",
+    "image": "images/hollow.png"
+  },
+  {
+    "id": "homesick",
+    "title": "Homesick",
+    "description": "longing for a familiarity of home when away",
+    "image": "images/homesick.png"
+  },
+  {
+    "id": "hopeful",
+    "title": "Hopeful",
+    "description": "optimistic that something good will happen",
+    "image": "images/hopeful.png"
+  },
+  {
+    "id": "hopeless",
+    "title": "Hopeless",
+    "description": "feel completely defeated and in despair about the future",
+    "image": "images/hopeless.png"
+  },
+  {
+    "id": "horrified",
+    "title": "Horrified",
+    "description": "experiencing intense fear or disgust",
+    "image": "images/horrified.png"
+  },
+  {
+    "id": "humiliated",
+    "title": "Humiliated",
+    "description": "feeling exposed and foolish in front of others",
+    "image": "images/humiliated.png"
+  },
+  {
+    "id": "hurting",
+    "title": "Hurting",
+    "description": "experiencing physical or emotional pain",
+    "image": "images/hurting.png"
+  },
+  {
+    "id": "hyper",
+    "title": "Hyper",
+    "description": "feeling energetic and like you want to move around",
+    "image": "images/hyper.png"
+  },
+  {
+    "id": "icky",
+    "title": "Icky",
+    "description": "feeling something is distasteful or disgusting",
+    "image": "images/icky.png"
+  },
+  {
+    "id": "impassioned",
+    "title": "Impassioned",
+    "description": "filled with lots of emotion",
+    "image": "images/impassioned.png"
+  },
+  {
+    "id": "imperturbable",
+    "title": "Imperturbable",
+    "description": "feeling in control of yourself and the situation, composed and unruffled",
+    "image": "images/imperturbable.png"
+  },
+  {
+    "id": "in_love",
+    "title": "In love",
+    "description": "feeling a strong emotional attachment, often romantic and sexual",
+    "image": "images/in_love.png"
+  },
+  {
+    "id": "inadequate",
+    "title": "Inadequate",
+    "description": "feeling that who you are is insufficient or lacking in some way",
+    "image": "images/inadequate.png"
+  },
+  {
+    "id": "included",
+    "title": "Included",
+    "description": "feeling like you're part of a group",
+    "image": "images/included.png"
+  },
+  {
+    "id": "incompetent",
+    "title": "Incompetent",
+    "description": "feeling you do not have what it takes to accomplish a task",
+    "image": "images/incompetent.png"
+  },
+  {
+    "id": "indecisive",
+    "title": "Indecisive",
+    "description": "feeling unable to make a decision due to conflicting emotions",
+    "image": "images/indecisive.png"
+  },
+  {
+    "id": "indifferent",
+    "title": "Indifferent",
+    "description": "not caring or interested",
+    "image": "images/indifferent.png"
+  },
+  {
+    "id": "indignant",
+    "title": "Indignant",
+    "description": "feeling angry and disgusted when unfairly treated",
+    "image": "images/indignant.png"
+  },
+  {
+    "id": "infatuated",
+    "title": "Infatuated",
+    "description": "having intense interest in someone or something at the beginning of a relationship; this feeling will grow into love or dissipate over time",
+    "image": "images/infatuated.png"
+  },
+  {
+    "id": "insecure",
+    "title": "Insecure",
+    "description": "feeling uncertain and unconfident about yourself",
+    "image": "images/insecure.png"
+  },
+  {
+    "id": "inspired",
+    "title": "Inspired",
+    "description": "affected powerfully by something in a way that motivates you to do something",
+    "image": "images/inspired.png"
+  },
+  {
+    "id": "interested",
+    "title": "Interested",
+    "description": "being attracted to something and wanting to learn about it",
+    "image": "images/interested.png"
+  },
+  {
+    "id": "invalidated",
+    "title": "Invalidated",
+    "description": "feeling like you or your opinions were wiped away",
+    "image": "images/invalidated.png"
+  },
+  {
+    "id": "irate",
+    "title": "Irate",
+    "description": "feeling like your anger is almost out of control",
+    "image": "images/irate.png"
+  },
+  {
+    "id": "irked",
+    "title": "Irked",
+    "description": "feeling leery and impatient",
+    "image": "images/irked.png"
+  },
+  {
+    "id": "irritable",
+    "title": "Irritable",
+    "description": "feeling easily bothered or angered",
+    "image": "images/irritable.png"
+  },
+  {
+    "id": "irritated",
+    "title": "Irritated",
+    "description": "slightly angry with or annoyed by an action or event",
+    "image": "images/irritated.png"
+  },
+  {
+    "id": "isolated",
+    "title": "Isolated",
+    "description": "feeling like you're cut off from others",
+    "image": "images/isolated.png"
+  },
+  {
+    "id": "jealous",
+    "title": "Jealous",
+    "description": "threatened that you're losing an important relationship to someone else",
+    "image": "images/jealous.png"
+  },
+  {
+    "id": "jilted",
+    "title": "Jilted",
+    "description": "feeling deeply rejected after being suddenly left by a romantic partner",
+    "image": "images/jilted.png"
+  },
+  {
+    "id": "jittery",
+    "title": "Jittery",
+    "description": "feeling on edge and jumpy",
+    "image": "images/jittery.png"
+  },
+  {
+    "id": "joyful",
+    "title": "Joyful",
+    "description": "feeling pleasure and in high spirits",
+    "image": "images/joyful.png"
+  },
+  {
+    "id": "judged",
+    "title": "Judged",
+    "description": "to feel the weight of someone's opinion and judgment of you",
+    "image": "images/judged.png"
+  },
+  {
+    "id": "lazy",
+    "title": "Lazy",
+    "description": "lacking the motivation to invest energy and take action",
+    "image": "images/lazy.png"
+  },
+  {
+    "id": "letdown",
+    "title": "Letdown",
+    "description": "feeling when someone or something you were counting on does not come through",
+    "image": "images/letdown.png"
+  },
+  {
+    "id": "livid",
+    "title": "Livid",
+    "description": "feeling furious about something or someone",
+    "image": "images/livid.png"
+  },
+  {
+    "id": "lonely",
+    "title": "Lonely",
+    "description": "feeling sad because you are alone or disconnected",
+    "image": "images/lonely.png"
+  },
+  {
+    "id": "longing",
+    "title": "Longing",
+    "description": "strong, persistent desire; especially for something distant or unattainable",
+    "image": "images/longing.png"
+  },
+  {
+    "id": "lost",
+    "title": "Lost",
+    "description": "feeling uncomfortably alone and lacking direction",
+    "image": "images/lost.png"
+  },
+  {
+    "id": "loved",
+    "title": "Loved",
+    "description": "feeling like someone cares deeply for you",
+    "image": "images/loved.png"
+  },
+  {
+    "id": "lovesick",
+    "title": "Lovesick",
+    "description": "daydreaming about or missing someone you love",
+    "image": "images/lovesick.png"
+  },
+  {
+    "id": "loving",
+    "title": "Loving",
+    "description": "feeling love toward someone",
+    "image": "images/loving.png"
+  },
+  {
+    "id": "mad",
+    "title": "Mad",
+    "description": "feeling intensely angry",
+    "image": "images/mad.png"
+  },
+  {
+    "id": "malaised",
+    "title": "Malaised",
+    "description": "being uneasy and unsettled without real explanation",
+    "image": "images/malaised.png"
+  },
+  {
+    "id": "meh",
+    "title": "Meh",
+    "description": "feeling uninspired or blah",
+    "image": "images/meh.png"
+  },
+  {
+    "id": "melancholic",
+    "title": "Melancholic",
+    "description": "feeling low-grade sadness for a while",
+    "image": "images/melancholic.png"
+  },
+  {
+    "id": "mellow",
+    "title": "Mellow",
+    "description": "relaxed and laid back; easygoing",
+    "image": "images/mellow.png"
+  },
+  {
+    "id": "minimized",
+    "title": "Minimized",
+    "description": "feeling diminished or less than others by someone's words or actions",
+    "image": "images/minimized.png"
+  },
+  {
+    "id": "miserable",
+    "title": "Miserable",
+    "description": "feeling absolutely awful",
+    "image": "images/miserable.png"
+  },
+  {
+    "id": "morose",
+    "title": "Morose",
+    "description": "feeling sad and gloomy",
+    "image": "images/morose.png"
+  },
+  {
+    "id": "motivated",
+    "title": "Motivated",
+    "description": "enthusiastic about doing something",
+    "image": "images/motivated.png"
+  },
+  {
+    "id": "moved",
+    "title": "Moved",
+    "description": "a sudden feeling that happens after seeing something inspirational or sad",
+    "image": "images/moved.png"
+  },
+  {
+    "id": "nauseated",
+    "title": "Nauseated",
+    "description": "feeling sick with disgust",
+    "image": "images/nauseated.png"
+  },
+  {
+    "id": "neglected",
+    "title": "Neglected",
+    "description": "not getting enough care or attention",
+    "image": "images/neglected.png"
+  },
+  {
+    "id": "nervous",
+    "title": "Nervous",
+    "description": "jumpy and worried about the future or an uncertain event",
+    "image": "images/nervous.png"
+  },
+  {
+    "id": "nostalgic",
+    "title": "Nostalgic",
+    "description": "a sentimental longing for the happiness felt in former place, time or situation",
+    "image": "images/nostalgic.png"
+  },
+  {
+    "id": "numb",
+    "title": "Numb",
+    "description": "dampening or loss of sensitivity to feelings, with a hint of negative mood",
+    "image": "images/numb.png"
+  },
+  {
+    "id": "obsessed",
+    "title": "Obsessed",
+    "description": "preoccupied or haunted by an idea or interest",
+    "image": "images/obsessed.png"
+  },
+  {
+    "id": "ok",
+    "title": "Ok",
+    "description": "an understated feeling of wellbeing that is satisfactory but not exceptional or intense",
+    "image": "images/ok.png"
+  },
+  {
+    "id": "optimistic",
+    "title": "Optimistic",
+    "description": "hopeful and confident about the future",
+    "image": "images/optimistic.png"
+  },
+  {
+    "id": "overjoyed",
+    "title": "Overjoyed",
+    "description": "delighted, intensely happy",
+    "image": "images/overjoyed.png"
+  },
+  {
+    "id": "overwhelmed",
+    "title": "Overwhelmed",
+    "description": "feeling like you have been taken over by strong feelings",
+    "image": "images/overwhelmed.png"
+  },
+  {
+    "id": "painful",
+    "title": "Painful",
+    "description": "experiencing distress or feeling hurt",
+    "image": "images/painful.png"
+  },
+  {
+    "id": "panicked",
+    "title": "Panicked",
+    "description": "feeling frantic and overcome by fear",
+    "image": "images/panicked.png"
+  },
+  {
+    "id": "passionate",
+    "title": "Passionate",
+    "description": "feeling intense engagement and commitment to someone or something",
+    "image": "images/passionate.png"
+  },
+  {
+    "id": "pathetic",
+    "title": "Pathetic",
+    "description": "feeling miserably inadequate",
+    "image": "images/pathetic.png"
+  },
+  {
+    "id": "peaceful",
+    "title": "Peaceful",
+    "description": "quiet and calm; free from disturbance",
+    "image": "images/peaceful.png"
+  },
+  {
+    "id": "peeved",
+    "title": "Peeved",
+    "description": "slightly irritated about something",
+    "image": "images/peeved.png"
+  },
+  {
+    "id": "pensive",
+    "title": "Pensive",
+    "description": "engaged in reflection, deep or serious thought",
+    "image": "images/pensive.png"
+  },
+  {
+    "id": "pessimistic",
+    "title": "Pessimistic",
+    "description": "having a negative outlook and expecting the worst to happen",
+    "image": "images/pessimistic.png"
+  },
+  {
+    "id": "pissed",
+    "title": "Pissed",
+    "description": "very angry or annoyed",
+    "image": "images/pissed.png"
+  },
+  {
+    "id": "playful",
+    "title": "Playful",
+    "description": "feeling happy and lighthearted",
+    "image": "images/playful.png"
+  },
+  {
+    "id": "pleasant",
+    "title": "Pleasant",
+    "description": "feeling mostly positive",
+    "image": "images/pleasant.png"
+  },
+  {
+    "id": "pleased",
+    "title": "Pleased",
+    "description": "feeling content and happy about a particular situation or person",
+    "image": "images/pleased.png"
+  },
+  {
+    "id": "poised",
+    "title": "Poised",
+    "description": "feeling composed and self-confident",
+    "image": "images/poised.png"
+  },
+  {
+    "id": "poopy",
+    "title": "Poopy",
+    "description": "a casual way to describe feeling unpleasant or unwell",
+    "image": "images/poopy.png"
+  },
+  {
+    "id": "present",
+    "title": "Present",
+    "description": "being fully aware of the moment and free of internal noise",
+    "image": "images/present.png"
+  },
+  {
+    "id": "pressured",
+    "title": "Pressured",
+    "description": "feeling as if an important outcome depends on you",
+    "image": "images/pressured.png"
+  },
+  {
+    "id": "productive",
+    "title": "Productive",
+    "description": "feeling like you are accomplishing your tasks or achieving your goals",
+    "image": "images/productive.png"
+  },
+  {
+    "id": "protective",
+    "title": "Protective",
+    "description": "feeling the need to keep someone or something safe from harm",
+    "image": "images/protective.png"
+  },
+  {
+    "id": "proud",
+    "title": "Proud",
+    "description": "pleased with your own achievements or those of someone close to you",
+    "image": "images/proud.png"
+  },
+  {
+    "id": "refreshed",
+    "title": "Refreshed",
+    "description": "feeling renewed, rested, and like your strength is restored",
+    "image": "images/refreshed.png"
+  },
+  {
+    "id": "regretful",
+    "title": "Regretful",
+    "description": "feeling bad when you do something that you wish you hadn't",
+    "image": "images/regretful.png"
+  },
+  {
+    "id": "reinvigorated",
+    "title": "Reinvigorated",
+    "description": "feeling renewed energy",
+    "image": "images/reinvigorated.png"
+  },
+  {
+    "id": "rejected",
+    "title": "Rejected",
+    "description": "feeling not wanted or accepted",
+    "image": "images/rejected.png"
+  },
+  {
+    "id": "rejuvenated",
+    "title": "Rejuvenated",
+    "description": "feeling revitalized, like your strength and energy are fully restored",
+    "image": "images/rejuvenated.png"
+  },
+  {
+    "id": "relaxed",
+    "title": "Relaxed",
+    "description": "feeling casual and restful in body and mind",
+    "image": "images/relaxed.png"
+  },
+  {
+    "id": "relieved",
+    "title": "Relieved",
+    "description": "feeling at ease after an unpleasant feeling goes away",
+    "image": "images/relieved.png"
+  },
+  {
+    "id": "remorseful",
+    "title": "Remorseful",
+    "description": "feeling sorry about something wrong you have done",
+    "image": "images/remorseful.png"
+  },
+  {
+    "id": "repulsed",
+    "title": "Repulsed",
+    "description": "nauseated by someone or something",
+    "image": "images/repulsed.png"
+  },
+  {
+    "id": "resentful",
+    "title": "Resentful",
+    "description": "feeling bitter or angry about something you think is unfair",
+    "image": "images/resentful.png"
+  },
+  {
+    "id": "resigned",
+    "title": "Resigned",
+    "description": "accepting something unpleasant that one does not have control over",
+    "image": "images/resigned.png"
+  },
+  {
+    "id": "respected",
+    "title": "Respected",
+    "description": "feeling like people think highly of you",
+    "image": "images/respected.png"
+  },
+  {
+    "id": "restless",
+    "title": "Restless",
+    "description": "unable to relax due to anxiety or boredom",
+    "image": "images/restless.png"
+  },
+  {
+    "id": "reverent",
+    "title": "Reverent",
+    "description": "solemn respect of a spiritual nature",
+    "image": "images/reverent.png"
+  },
+  {
+    "id": "romantic",
+    "title": "Romantic",
+    "description": "having the desire to express affection and connection with someone in a special way",
+    "image": "images/romantic.png"
+  },
+  {
+    "id": "rushed",
+    "title": "Rushed",
+    "description": "feeling pressured to move or do something quickly",
+    "image": "images/rushed.png"
+  },
+  {
+    "id": "sad",
+    "title": "Sad",
+    "description": "feeling unhappy about something",
+    "image": "images/sad.png"
+  },
+  {
+    "id": "safe",
+    "title": "Safe",
+    "description": "feeling protected from danger",
+    "image": "images/safe.png"
+  },
+  {
+    "id": "satisfied",
+    "title": "Satisfied",
+    "description": "pleased with what you have or with something you did",
+    "image": "images/satisfied.png"
+  },
+  {
+    "id": "scared",
+    "title": "Scared",
+    "description": "perceiving threat or danger, whether physical or physiological",
+    "image": "images/scared.png"
+  },
+  {
+    "id": "scorn",
+    "title": "Scorn",
+    "description": "feeling that someone or something is worthless or despicable",
+    "image": "images/scorn.png"
+  },
+  {
+    "id": "secure",
+    "title": "Secure",
+    "description": "feeling safe and protected",
+    "image": "images/secure.png"
+  },
+  {
+    "id": "sensual",
+    "title": "Sensual",
+    "description": "feeling open to touch and sensory experience that brings physical pleasure",
+    "image": "images/sensual.png"
+  },
+  {
+    "id": "serene",
+    "title": "Serene",
+    "description": "calm and peaceful; untroubled",
+    "image": "images/serene.png"
+  },
+  {
+    "id": "shocked",
+    "title": "Shocked",
+    "description": "experiencing extreme horror, disgust, and surprise",
+    "image": "images/shocked.png"
+  },
+  {
+    "id": "silly",
+    "title": "Silly",
+    "description": "feeling a bit foolish",
+    "image": "images/silly.png"
+  },
+  {
+    "id": "solemn",
+    "title": "Solemn",
+    "description": "feeling serious with a tinge of sadness",
+    "image": "images/solemn.png"
+  },
+  {
+    "id": "sorrowful",
+    "title": "Sorrowful",
+    "description": "full of intense sadness",
+    "image": "images/sorrowful.png"
+  },
+  {
+    "id": "spent",
+    "title": "Spent",
+    "description": "feeling extremely exhausted, both in body and mind",
+    "image": "images/spent.png"
+  },
+  {
+    "id": "spiteful",
+    "title": "Spiteful",
+    "description": "a desire to infuriate someone to get back at them",
+    "image": "images/spiteful.png"
+  },
+  {
+    "id": "stable",
+    "title": "Stable",
+    "description": "having the sense you are in control and not easily upset or disturbed",
+    "image": "images/stable.png"
+  },
+  {
+    "id": "startled",
+    "title": "Startled",
+    "description": "move or jump suddenly with surprise or alarm",
+    "image": "images/startled.png"
+  },
+  {
+    "id": "stoked",
+    "title": "Stoked",
+    "description": "feeling excited or pleased about something",
+    "image": "images/stoked.png"
+  },
+  {
+    "id": "strained",
+    "title": "Strained",
+    "description": "tension from engaging in extreme effort",
+    "image": "images/strained.png"
+  },
+  {
+    "id": "stressed",
+    "title": "Stressed",
+    "description": "strained mentally or emotionally from too many demands and not enough resources",
+    "image": "images/stressed.png"
+  },
+  {
+    "id": "stuck",
+    "title": "Stuck",
+    "description": "feeling trapped, blocked, or unable to make progress in a situation or relationship",
+    "image": "images/stuck.png"
+  },
+  {
+    "id": "stunned",
+    "title": "Stunned",
+    "description": "feeling confused or astounded by an event",
+    "image": "images/stunned.png"
+  },
+  {
+    "id": "successful",
+    "title": "Successful",
+    "description": "feeling like you've achieved something important to you",
+    "image": "images/successful.png"
+  },
+  {
+    "id": "suffocated",
+    "title": "Suffocated",
+    "description": "feeling trapped or oppressed, as if you cannot breathe",
+    "image": "images/suffocated.png"
+  },
+  {
+    "id": "sullen",
+    "title": "Sullen",
+    "description": "silently expressing a bad mood",
+    "image": "images/sullen.png"
+  },
+  {
+    "id": "supported",
+    "title": "Supported",
+    "description": "feeling like someone is there for you",
+    "image": "images/supported.png"
+  },
+  {
+    "id": "surprised",
+    "title": "Surprised",
+    "description": "caught off guard by something unexpected or unusual",
+    "image": "images/surprised.png"
+  },
+  {
+    "id": "sympathetic",
+    "title": "Sympathetic",
+    "description": "feeling sorry or sorrowful for someone else",
+    "image": "images/sympathetic.png"
+  },
+  {
+    "id": "taken_aback",
+    "title": "Taken aback",
+    "description": "being surprised by something unpleasant or offensive",
+    "image": "images/taken_aback.png"
+  },
+  {
+    "id": "talkative",
+    "title": "Talkative",
+    "description": "having the desire to express thoughts and opinions in a conversation",
+    "image": "images/talkative.png"
+  },
+  {
+    "id": "tenderness",
+    "title": "Tenderness",
+    "description": "feeling gentle and kind toward someone",
+    "image": "images/tenderness.png"
+  },
+  {
+    "id": "tense",
+    "title": "Tense",
+    "description": "unable to relax",
+    "image": "images/tense.png"
+  },
+  {
+    "id": "terrified",
+    "title": "Terrified",
+    "description": "consumed by fear",
+    "image": "images/terrified.png"
+  },
+  {
+    "id": "thankful",
+    "title": "Thankful",
+    "description": "feeling pleased or appreciative",
+    "image": "images/thankful.png"
+  },
+  {
+    "id": "thoughtful",
+    "title": "Thoughtful",
+    "description": "being considerate or reflective about a situation (past, present, or future), oneself, or others",
+    "image": "images/thoughtful.png"
+  },
+  {
+    "id": "thrilled",
+    "title": "Thrilled",
+    "description": "feeling very excited all of a sudden",
+    "image": "images/thrilled.png"
+  },
+  {
+    "id": "tired",
+    "title": "Tired",
+    "description": "feeling like you need to rest",
+    "image": "images/tired.png"
+  },
+  {
+    "id": "touched",
+    "title": "Touched",
+    "description": "being emotionally stirred or moved",
+    "image": "images/touched.png"
+  },
+  {
+    "id": "tranquil",
+    "title": "Tranquil",
+    "description": "peaceful, free from tension",
+    "image": "images/tranquil.png"
+  },
+  {
+    "id": "trapped",
+    "title": "Trapped",
+    "description": "feeling like there's no way out",
+    "image": "images/trapped.png"
+  },
+  {
+    "id": "triggered",
+    "title": "Triggered",
+    "description": "feeling set off or activated by something",
+    "image": "images/triggered.png"
+  },
+  {
+    "id": "troubled",
+    "title": "Troubled",
+    "description": "feeling worried about a problem or conflict",
+    "image": "images/troubled.png"
+  },
+  {
+    "id": "turned_off",
+    "title": "Turned off",
+    "description": "shutting down interest in someone because they have done something unacceptable",
+    "image": "images/turned_off.png"
+  },
+  {
+    "id": "unappreciated",
+    "title": "Unappreciated",
+    "description": "not being given thanks or gratitude you think you deserve",
+    "image": "images/unappreciated.png"
+  },
+  {
+    "id": "unbothered",
+    "title": "Unbothered",
+    "description": "the sense you can manage your emotions in the midst of challenges and won't be thrown off by the events around you",
+    "image": "images/unbothered.png"
+  },
+  {
+    "id": "uncertain",
+    "title": "Uncertain",
+    "description": "lack of clarity or confidence about something",
+    "image": "images/uncertain.png"
+  },
+  {
+    "id": "uncomfortable",
+    "title": "Uncomfortable",
+    "description": "feeling of unease related to uncertainty",
+    "image": "images/uncomfortable.png"
+  },
+  {
+    "id": "understood",
+    "title": "Understood",
+    "description": "feeling that someone gets you",
+    "image": "images/understood.png"
+  },
+  {
+    "id": "undervalued",
+    "title": "Undervalued",
+    "description": "feeling not being appreciated enough",
+    "image": "images/undervalued.png"
+  },
+  {
+    "id": "uneasy",
+    "title": "Uneasy",
+    "description": "vague sense that something is wrong",
+    "image": "images/uneasy.png"
+  },
+  {
+    "id": "unhappy",
+    "title": "Unhappy",
+    "description": "generalized feeling of unpleasantness or displeasure with someone/something, often in combination with disappointment or sadness",
+    "image": "images/unhappy.png"
+  },
+  {
+    "id": "unmotivated",
+    "title": "Unmotivated",
+    "description": "lacking drive or enthusiasm for something, particularly work or study",
+    "image": "images/unmotivated.png"
+  },
+  {
+    "id": "unseen",
+    "title": "Unseen",
+    "description": "feeling not noticed or invisible to others",
+    "image": "images/unseen.png"
+  },
+  {
+    "id": "unstable",
+    "title": "Unstable",
+    "description": "feeling unbalanced and unsteady",
+    "image": "images/unstable.png"
+  },
+  {
+    "id": "upbeat",
+    "title": "Upbeat",
+    "description": "feeling high energy and bubbly",
+    "image": "images/upbeat.png"
+  },
+  {
+    "id": "upset",
+    "title": "Upset",
+    "description": "feeling disturbed or agitated",
+    "image": "images/upset.png"
+  },
+  {
+    "id": "validated",
+    "title": "Validated",
+    "description": "feeling you are seen and accepted",
+    "image": "images/validated.png"
+  },
+  {
+    "id": "valued",
+    "title": "Valued",
+    "description": "feeling like you matter",
+    "image": "images/valued.png"
+  },
+  {
+    "id": "vengeful",
+    "title": "Vengeful",
+    "description": "a desire to harm someone because of a perceived injustice",
+    "image": "images/vengeful.png"
+  },
+  {
+    "id": "vulnerable",
+    "title": "Vulnerable",
+    "description": "feeling like you could easily be emotionally or mentally hurt",
+    "image": "images/vulnerable.png"
+  },
+  {
+    "id": "weary",
+    "title": "Weary",
+    "description": "tired, lacking spirit and strength to push forward",
+    "image": "images/weary.png"
+  },
+  {
+    "id": "welp",
+    "title": "Welp",
+    "description": "a casual way to describe feeling disappointed with resigned acceptance",
+    "image": "images/welp.png"
+  },
+  {
+    "id": "whole",
+    "title": "Whole",
+    "description": "feeling inner fullness and a sense of wellbeing",
+    "image": "images/whole.png"
+  },
+  {
+    "id": "wishful",
+    "title": "Wishful",
+    "description": "having or showing a wish, longing",
+    "image": "images/wishful.png"
+  },
+  {
+    "id": "wistful",
+    "title": "Wistful",
+    "description": "desire, with a trace of sadness",
+    "image": "images/wistful.png"
+  },
+  {
+    "id": "worried",
+    "title": "Worried",
+    "description": "troubled about actual or potential problems",
+    "image": "images/worried.png"
+  },
+  {
+    "id": "worthless",
+    "title": "Worthless",
+    "description": "feeling you have no real value and are not deserving",
+    "image": "images/worthless.png"
+  },
+  {
+    "id": "zen",
+    "title": "Zen",
+    "description": "a casual way to describe the feeling of being fully present and calm",
+    "image": "images/zen.png"
+  }
+]

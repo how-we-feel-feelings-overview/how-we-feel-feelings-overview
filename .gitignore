@@ -1,0 +1,4 @@
+.venv/
+.gradle/
+build/
+android_app/

@@ -1,0 +1,3192 @@
+[
+  {
+    "id": "abandoned",
+    "title": "Abandoned",
+    "title_de": "Verlassen",
+    "description": "feeling left behind and not considered, wanted, or cared about",
+    "description_de": "das Gefühl, zurückgelassen zu werden und nicht beachtet, gewollt oder umsorgt zu sein",
+    "image": "images/abandoned.png",
+    "x": -80,
+    "y": -45
+  },
+  {
+    "id": "absorbed",
+    "title": "Absorbed",
+    "title_de": "Vertieft",
+    "description": "fully focused and interested",
+    "description_de": "voll fokussiert und interessiert",
+    "image": "images/absorbed.png",
+    "x": 55,
+    "y": 40
+  },
+  {
+    "id": "abused",
+    "title": "Abused",
+    "title_de": "Misshandelt",
+    "description": "experiencing cruel or unjust treatment",
+    "description_de": "grausame oder ungerechte Behandlung zu erleben",
+    "image": "images/abused.png",
+    "x": -95,
+    "y": 20
+  },
+  {
+    "id": "accepted",
+    "title": "Accepted",
+    "title_de": "Akzeptiert",
+    "description": "feeling acknowledged and seen",
+    "description_de": "sich anerkannt und gesehen fühlen",
+    "image": "images/accepted.png",
+    "x": 70,
+    "y": 10
+  },
+  {
+    "id": "accomplished",
+    "title": "Accomplished",
+    "title_de": "Erfolgreich",
+    "description": "feeling effective and successful",
+    "description_de": "sich wirksam und erfolgreich fühlen",
+    "image": "images/accomplished.png",
+    "x": 80,
+    "y": 50
+  },
+  {
+    "id": "adoring",
+    "title": "Adoring",
+    "title_de": "Hingebungsvoll",
+    "description": "feeling a deep love or respect for something or someone",
+    "description_de": "tiefe Liebe oder Achtung für etwas oder jemanden empfinden",
+    "image": "images/adoring.png",
+    "x": 90,
+    "y": 35
+  },
+  {
+    "id": "affectionate",
+    "title": "Affectionate",
+    "title_de": "Zärtlich",
+    "description": "feeling or showing fondness",
+    "description_de": "Zuneigung fühlen oder zeigen",
+    "image": "images/affectionate.png",
+    "x": 75,
+    "y": 15
+  },
+  {
+    "id": "afraid",
+    "title": "Afraid",
+    "title_de": "Ängstlich",
+    "description": "experiencing fear or threat",
+    "description_de": "Angst oder eine Bedrohung erleben",
+    "image": "images/afraid.png",
+    "x": -75,
+    "y": 65
+  },
+  {
+    "id": "agitated",
+    "title": "Agitated",
+    "title_de": "Aufgewühlt",
+    "description": "very troubled and restless",
+    "description_de": "sehr beunruhigt und ruhelos",
+    "image": "images/agitated.png",
+    "x": -60,
+    "y": 80
+  },
+  {
+    "id": "alarmed",
+    "title": "Alarmed",
+    "title_de": "Alarmiert",
+    "description": "a sense of urgent fear or concern",
+    "description_de": "ein Gefühl dringender Angst oder Sorge",
+    "image": "images/alarmed.png",
+    "x": -70,
+    "y": 85
+  },
+  {
+    "id": "alert",
+    "title": "Alert",
+    "title_de": "Wachsam",
+    "description": "feeling awake and focused",
+    "description_de": "sich wach und konzentriert fühlen",
+    "image": "images/alert.png",
+    "x": 20,
+    "y": 75
+  },
+  {
+    "id": "alienated",
+    "title": "Alienated",
+    "title_de": "Entfremdet",
+    "description": "feeling like you have been made a stranger to others, like they have no feelings or affection towards you",
+    "description_de": "das Gefühl, anderen fremd gemacht worden zu sein, als hätten sie keine Gefühle oder Zuneigung für dich",
+    "image": "images/alienated.png",
+    "x": -75,
+    "y": -35
+  },
+  {
+    "id": "alive",
+    "title": "Alive",
+    "title_de": "Lebendig",
+    "description": "filled with energy and vitality",
+    "description_de": "voller Energie und Vitalität",
+    "image": "images/alive.png",
+    "x": 85,
+    "y": 85
+  },
+  {
+    "id": "amazed",
+    "title": "Amazed",
+    "title_de": "Erstaunt",
+    "description": "feeling lost in wonder about a particular event",
+    "description_de": "über ein bestimmtes Ereignis ganz in Staunen versetzt sein",
+    "image": "images/amazed.png",
+    "x": 75,
+    "y": 70
+  },
+  {
+    "id": "ambivalent",
+    "title": "Ambivalent",
+    "title_de": "Ambivalent",
+    "description": "having contradictory attitudes or feelings about something",
+    "description_de": "widersprüchliche Haltungen oder Gefühle gegenüber etwas haben",
+    "image": "images/ambivalent.png",
+    "x": -10,
+    "y": 10
+  },
+  {
+    "id": "amused",
+    "title": "Amused",
+    "title_de": "Amüsiert",
+    "description": "finding something funny or entertaining",
+    "description_de": "etwas lustig oder unterhaltsam finden",
+    "image": "images/amused.png",
+    "x": 65,
+    "y": 45
+  },
+  {
+    "id": "angry",
+    "title": "Angry",
+    "title_de": "Wütend",
+    "description": "strongly bothered about a perceived injustice",
+    "description_de": "stark gestört über eine wahrgenommene Ungerechtigkeit",
+    "image": "images/angry.png",
+    "x": -70,
+    "y": 80
+  },
+  {
+    "id": "anguished",
+    "title": "Anguished",
+    "title_de": "Gepeinigt",
+    "description": "experiencing severe physiological pain or suffering",
+    "description_de": "schwere körperliche oder seelische Schmerzen oder Leiden erleben",
+    "image": "images/anguished.png",
+    "x": -90,
+    "y": 35
+  },
+  {
+    "id": "annoyed",
+    "title": "Annoyed",
+    "title_de": "Genervt",
+    "description": "bothered by something displeasing or uncomfortable",
+    "description_de": "gestört von etwas Unangenehmem oder Unbehaglichem",
+    "image": "images/annoyed.png",
+    "x": -45,
+    "y": 45
+  },
+  {
+    "id": "anxious",
+    "title": "Anxious",
+    "title_de": "Besorgt",
+    "description": "worried and uneasy about an uncertain outcome",
+    "description_de": "angespannt und unruhig wegen eines ungewissen Ausgangs",
+    "image": "images/anxious.png",
+    "x": -65,
+    "y": 70
+  },
+  {
+    "id": "apathetic",
+    "title": "Apathetic",
+    "title_de": "Apathisch",
+    "description": "lacking enthusiasm or interest",
+    "description_de": "ohne Begeisterung oder Interesse",
+    "image": "images/apathetic.png",
+    "x": -25,
+    "y": -75
+  },
+  {
+    "id": "appreciated",
+    "title": "Appreciated",
+    "title_de": "Wertgeschätzt",
+    "description": "feeling recognized and worthy",
+    "description_de": "sich erkannt und würdig fühlen",
+    "image": "images/appreciated.png",
+    "x": 75,
+    "y": 20
+  },
+  {
+    "id": "apprehensive",
+    "title": "Apprehensive",
+    "title_de": "Beklommen",
+    "description": "unease and worry about something that might happen",
+    "description_de": "Unbehagen und Sorge vor etwas, das geschehen könnte",
+    "image": "images/apprehensive.png",
+    "x": -55,
+    "y": 50
+  },
+  {
+    "id": "ashamed",
+    "title": "Ashamed",
+    "title_de": "Beschämt",
+    "description": "feeling lower self-worth as a result of who you are or what you did",
+    "description_de": "ein geringeres Selbstwertgefühl aufgrund dessen, wer du bist oder was du getan hast",
+    "image": "images/ashamed.png",
+    "x": -75,
+    "y": -30
+  },
+  {
+    "id": "astonished",
+    "title": "Astonished",
+    "title_de": "Verblüfft",
+    "description": "greatly surprised or impressed",
+    "description_de": "stark überrascht oder beeindruckt",
+    "image": "images/astonished.png",
+    "x": 50,
+    "y": 85
+  },
+  {
+    "id": "at_ease",
+    "title": "At ease",
+    "title_de": "Ungezwungen",
+    "description": "feeling content and comfortable",
+    "description_de": "sich zufrieden und wohl fühlen",
+    "image": "images/at_ease.png",
+    "x": 65,
+    "y": -45
+  },
+  {
+    "id": "attentive",
+    "title": "Attentive",
+    "title_de": "Aufmerksam",
+    "description": "focused on what you're doing",
+    "description_de": "auf das konzentriert, was du gerade tust",
+    "image": "images/attentive.png",
+    "x": 35,
+    "y": 40
+  },
+  {
+    "id": "avoidant",
+    "title": "Avoidant",
+    "title_de": "Vermeidend",
+    "description": "unwilling to face or engage with someone or something",
+    "description_de": "nicht bereit, sich jemandem oder etwas zu stellen oder damit auseinanderzusetzen",
+    "image": "images/avoidant.png",
+    "x": -40,
+    "y": -20
+  },
+  {
+    "id": "awe",
+    "title": "Awe",
+    "title_de": "Ehrfurcht",
+    "description": "feeling like you are in the presence of something vast",
+    "description_de": "das Gefühl, vor etwas Unermesslichem zu stehen",
+    "image": "images/awe.png",
+    "x": 70,
+    "y": 60
+  },
+  {
+    "id": "balanced",
+    "title": "Balanced",
+    "title_de": "Ausgeglichen",
+    "description": "feeling stable and satisfied",
+    "description_de": "sich stabil und zufrieden fühlen",
+    "image": "images/balanced.png",
+    "x": 60,
+    "y": -30
+  },
+  {
+    "id": "bereft",
+    "title": "Bereft",
+    "title_de": "Beraubt",
+    "description": "suffering a loss of someone or something",
+    "description_de": "den Verlust von jemandem oder etwas erleiden",
+    "image": "images/bereft.png",
+    "x": -85,
+    "y": -50
+  },
+  {
+    "id": "betrayed",
+    "title": "Betrayed",
+    "title_de": "Verraten",
+    "description": "feeling hurt when someone breaks your trust",
+    "description_de": "sich verletzt fühlen, wenn jemand dein Vertrauen bricht",
+    "image": "images/betrayed.png",
+    "x": -85,
+    "y": 45
+  },
+  {
+    "id": "bleh",
+    "title": "Bleh",
+    "title_de": "Flau",
+    "description": "feeling indifference or mild discomfort",
+    "description_de": "Gleichgültigkeit oder leichtes Unbehagen spüren",
+    "image": "images/bleh.png",
+    "x": -20,
+    "y": -45
+  },
+  {
+    "id": "blessed",
+    "title": "Blessed",
+    "title_de": "Gesegnet",
+    "description": "feeling thankful and fortunate for what you have",
+    "description_de": "dankbar und glücklich über das sein, was du hast",
+    "image": "images/blessed.png",
+    "x": 85,
+    "y": 15
+  },
+  {
+    "id": "blissful",
+    "title": "Blissful",
+    "title_de": "Selig",
+    "description": "feeling full of joy",
+    "description_de": "voller Freude sein",
+    "image": "images/blissful.png",
+    "x": 95,
+    "y": 40
+  },
+  {
+    "id": "blue",
+    "title": "Blue",
+    "title_de": "Trübsinnig",
+    "description": "feeling sad, gloom, or dispirited",
+    "description_de": "sich traurig, bedrückt oder mutlos fühlen",
+    "image": "images/blue.png",
+    "x": -55,
+    "y": -60
+  },
+  {
+    "id": "bored",
+    "title": "Bored",
+    "title_de": "Gelangweilt",
+    "description": "lacking interest in something or someone",
+    "description_de": "ohne Interesse an etwas oder jemandem",
+    "image": "images/bored.png",
+    "x": -20,
+    "y": -70
+  },
+  {
+    "id": "brooding",
+    "title": "Brooding",
+    "title_de": "Grüblerisch",
+    "description": "preoccupied with depressing or painful thoughts",
+    "description_de": "mit bedrückenden oder schmerzhaften Gedanken beschäftigt",
+    "image": "images/brooding.png",
+    "x": -65,
+    "y": -35
+  },
+  {
+    "id": "buoyant",
+    "title": "Buoyant",
+    "title_de": "Beschwingt",
+    "description": "feeling cheerful and lively",
+    "description_de": "sich fröhlich und lebhaft fühlen",
+    "image": "images/buoyant.png",
+    "x": 75,
+    "y": 75
+  },
+  {
+    "id": "burdened",
+    "title": "Burdened",
+    "title_de": "Belastet",
+    "description": "feeling encumbered by and responsible for something or someone",
+    "description_de": "sich durch etwas oder jemanden beschwert und verantwortlich fühlen",
+    "image": "images/burdened.png",
+    "x": -60,
+    "y": -25
+  },
+  {
+    "id": "burned_out",
+    "title": "Burned out",
+    "title_de": "Ausgebrannt",
+    "description": "feeling exhausted from ongoing stress",
+    "description_de": "erschöpft von anhaltendem Stress",
+    "image": "images/burned_out.png",
+    "x": -65,
+    "y": -90
+  },
+  {
+    "id": "calm",
+    "title": "Calm",
+    "title_de": "Ruhig",
+    "description": "feeling free of stress, agitation, and worry",
+    "description_de": "frei von Stress, Unruhe und Sorge",
+    "image": "images/calm.png",
+    "x": 55,
+    "y": -65
+  },
+  {
+    "id": "cancelled",
+    "title": "Cancelled",
+    "title_de": "Ausgegrenzt",
+    "description": "feeling cast out because of a perceived offense",
+    "description_de": "wegen eines wahrgenommenen Vergehens ausgeschlossen werden",
+    "image": "images/cancelled.png",
+    "x": -75,
+    "y": -15
+  },
+  {
+    "id": "carefree",
+    "title": "Carefree",
+    "title_de": "Sorglos",
+    "description": "feeling free of worry and lighthearted",
+    "description_de": "frei von Sorgen und unbeschwert",
+    "image": "images/carefree.png",
+    "x": 75,
+    "y": 25
+  },
+  {
+    "id": "challenged",
+    "title": "Challenged",
+    "title_de": "Gefordert",
+    "description": "feeling pushed to reach a higher goal",
+    "description_de": "angespornt, ein höheres Ziel zu erreichen",
+    "image": "images/challenged.png",
+    "x": 25,
+    "y": 65
+  },
+  {
+    "id": "chatty",
+    "title": "Chatty",
+    "title_de": "Plauderhaft",
+    "description": "feeling like talking in a friendly, informal way",
+    "description_de": "Lust haben, auf freundliche, zwanglose Weise zu reden",
+    "image": "images/chatty.png",
+    "x": 55,
+    "y": 60
+  },
+  {
+    "id": "cheerful",
+    "title": "Cheerful",
+    "title_de": "Fröhlich",
+    "description": "full of happy feelings",
+    "description_de": "voller heiterer Gefühle",
+    "image": "images/cheerful.png",
+    "x": 80,
+    "y": 60
+  },
+  {
+    "id": "chill",
+    "title": "Chill",
+    "title_de": "Entspannt",
+    "description": "feeling relaxed and easygoing",
+    "description_de": "sich locker und gelassen fühlen",
+    "image": "images/chill.png",
+    "x": 60,
+    "y": -55
+  },
+  {
+    "id": "clear",
+    "title": "Clear",
+    "title_de": "Klar",
+    "description": "the feeling that you can perceive, understand, or interpret events or situations you are facing",
+    "description_de": "das Gefühl, Ereignisse oder Situationen, denen du begegnest, wahrnehmen, verstehen oder deuten zu können",
+    "image": "images/clear.png",
+    "x": 50,
+    "y": 15
+  },
+  {
+    "id": "comfortable",
+    "title": "Comfortable",
+    "title_de": "Wohlfühlend",
+    "description": "feeling reassured both in mind and body",
+    "description_de": "sich an Geist und Körper beruhigt und sicher fühlen",
+    "image": "images/comfortable.png",
+    "x": 65,
+    "y": -40
+  },
+  {
+    "id": "compassionate",
+    "title": "Compassionate",
+    "title_de": "Mitfühlend",
+    "description": "showing care and concern for someone",
+    "description_de": "Fürsorge und Anteilnahme für jemanden zeigen",
+    "image": "images/compassionate.png",
+    "x": 65,
+    "y": -10
+  },
+  {
+    "id": "competent",
+    "title": "Competent",
+    "title_de": "Kompetent",
+    "description": "feeling capable of doing something successfully",
+    "description_de": "sich fähig fühlen, etwas erfolgreich zu tun",
+    "image": "images/competent.png",
+    "x": 65,
+    "y": 30
+  },
+  {
+    "id": "concerned",
+    "title": "Concerned",
+    "title_de": "Besorgt",
+    "description": "wondering if someone or something is okay",
+    "description_de": "sich fragen, ob es jemandem oder etwas gut geht",
+    "image": "images/concerned.png",
+    "x": -35,
+    "y": 25
+  },
+  {
+    "id": "confident",
+    "title": "Confident",
+    "title_de": "Selbstbewusst",
+    "description": "feeling sure of yourself",
+    "description_de": "sich seiner selbst sicher sein",
+    "image": "images/confident.png",
+    "x": 70,
+    "y": 45
+  },
+  {
+    "id": "conflicted",
+    "title": "Conflicted",
+    "title_de": "Zerrissen",
+    "description": "having mutually inconsistent feelings about something",
+    "description_de": "einander widersprechende Gefühle über etwas haben",
+    "image": "images/conflicted.png",
+    "x": -35,
+    "y": 30
+  },
+  {
+    "id": "confused",
+    "title": "Confused",
+    "title_de": "Verwirrt",
+    "description": "feeling unable to make sense of something",
+    "description_de": "sich außerstande fühlen, aus etwas schlau zu werden",
+    "image": "images/confused.png",
+    "x": -25,
+    "y": 15
+  },
+  {
+    "id": "connected",
+    "title": "Connected",
+    "title_de": "Verbunden",
+    "description": "feeling close to someone or part of a community",
+    "description_de": "sich jemandem nah oder als Teil einer Gemeinschaft fühlen",
+    "image": "images/connected.png",
+    "x": 75,
+    "y": 5
+  },
+  {
+    "id": "contemplative",
+    "title": "Contemplative",
+    "title_de": "Nachdenklich",
+    "description": "a reflective and thoughtful state, usually for a prolonged time",
+    "description_de": "ein besinnlicher und gedankenvoller Zustand, meist über längere Zeit",
+    "image": "images/contemplative.png",
+    "x": 15,
+    "y": -35
+  },
+  {
+    "id": "contempt",
+    "title": "Contempt",
+    "title_de": "Verachtung",
+    "description": "feeling a combination of anger and disgust",
+    "description_de": "eine Mischung aus Wut und Ekel empfinden",
+    "image": "images/contempt.png",
+    "x": -75,
+    "y": 30
+  },
+  {
+    "id": "content",
+    "title": "Content",
+    "title_de": "Zufrieden",
+    "description": "feeling complete and like you are enough",
+    "description_de": "sich vollständig fühlen und wie du bist, genug sein",
+    "image": "images/content.png",
+    "x": 70,
+    "y": -35
+  },
+  {
+    "id": "copacetic",
+    "title": "Copacetic",
+    "title_de": "Alles bestens",
+    "description": "feeling agreeable and free of problems",
+    "description_de": "sich einverstanden und frei von Problemen fühlen",
+    "image": "images/copacetic.png",
+    "x": 50,
+    "y": -25
+  },
+  {
+    "id": "crushed",
+    "title": "Crushed",
+    "title_de": "Zerschmettert",
+    "description": "overwhelmingly disappointed or let down",
+    "description_de": "überwältigend enttäuscht oder im Stich gelassen",
+    "image": "images/crushed.png",
+    "x": -85,
+    "y": -40
+  },
+  {
+    "id": "curious",
+    "title": "Curious",
+    "title_de": "Neugierig",
+    "description": "interested in learning something",
+    "description_de": "interessiert daran, etwas zu lernen",
+    "image": "images/curious.png",
+    "x": 45,
+    "y": 55
+  },
+  {
+    "id": "dazed",
+    "title": "Dazed",
+    "title_de": "Benommen",
+    "description": "feeling you are unable to think or react",
+    "description_de": "das Gefühl, nicht denken oder reagieren zu können",
+    "image": "images/dazed.png",
+    "x": -30,
+    "y": -55
+  },
+  {
+    "id": "dead_inside",
+    "title": "Dead inside",
+    "title_de": "Innerlich tot",
+    "description": "depressed to the point of feeling you've lost your spirit or soul",
+    "description_de": "so niedergeschlagen, dass du das Gefühl hast, deinen Geist oder deine Seele verloren zu haben",
+    "image": "images/dead_inside.png",
+    "x": -85,
+    "y": -95
+  },
+  {
+    "id": "defeated",
+    "title": "Defeated",
+    "title_de": "Geschlagen",
+    "description": "feeling demoralized or overcome by adversity",
+    "description_de": "sich entmutigt oder von Widrigkeiten überwältigt fühlen",
+    "image": "images/defeated.png",
+    "x": -70,
+    "y": -70
+  },
+  {
+    "id": "deficient",
+    "title": "Deficient",
+    "title_de": "Unzulänglich",
+    "description": "feeling inadequate or like you lack a desired quality",
+    "description_de": "sich unzureichend fühlen oder eine gewünschte Eigenschaft zu vermissen",
+    "image": "images/deficient.png",
+    "x": -60,
+    "y": -45
+  },
+  {
+    "id": "dejected",
+    "title": "Dejected",
+    "title_de": "Niedergeschlagen",
+    "description": "feeling unhappy, low in spirits",
+    "description_de": "sich unglücklich und mutlos fühlen",
+    "image": "images/dejected.png",
+    "x": -65,
+    "y": -65
+  },
+  {
+    "id": "delighted",
+    "title": "Delighted",
+    "title_de": "Erfreut",
+    "description": "feeling lifted by joy",
+    "description_de": "von Freude gehoben sein",
+    "image": "images/delighted.png",
+    "x": 85,
+    "y": 65
+  },
+  {
+    "id": "depressed",
+    "title": "Depressed",
+    "title_de": "Deprimiert",
+    "description": "extremely unhappy and dispirited",
+    "description_de": "äußerst unglücklich und mutlos",
+    "image": "images/depressed.png",
+    "x": -80,
+    "y": -80
+  },
+  {
+    "id": "desire",
+    "title": "Desire",
+    "title_de": "Verlangen",
+    "description": "wishing or longing for something or someone",
+    "description_de": "sich etwas oder jemanden wünschen oder danach sehnen",
+    "image": "images/desire.png",
+    "x": 45,
+    "y": 35
+  },
+  {
+    "id": "desolate",
+    "title": "Desolate",
+    "title_de": "Trostlos",
+    "description": "feeling bleak and miserable",
+    "description_de": "sich düster und elend fühlen",
+    "image": "images/desolate.png",
+    "x": -85,
+    "y": -65
+  },
+  {
+    "id": "despair",
+    "title": "Despair",
+    "title_de": "Verzweiflung",
+    "description": "a feeling of complete hopelessness",
+    "description_de": "ein Gefühl völliger Hoffnungslosigkeit",
+    "image": "images/despair.png",
+    "x": -90,
+    "y": -55
+  },
+  {
+    "id": "determined",
+    "title": "Determined",
+    "title_de": "Entschlossen",
+    "description": "knowing what you want and not letting anything stand in the way",
+    "description_de": "wissen, was du willst, und dir nichts in den Weg legen lassen",
+    "image": "images/determined.png",
+    "x": 55,
+    "y": 75
+  },
+  {
+    "id": "disappointed",
+    "title": "Disappointed",
+    "title_de": "Enttäuscht",
+    "description": "sad because your expectations were not met",
+    "description_de": "traurig, weil deine Erwartungen nicht erfüllt wurden",
+    "image": "images/disappointed.png",
+    "x": -55,
+    "y": -30
+  },
+  {
+    "id": "discombobulated",
+    "title": "Discombobulated",
+    "title_de": "Durcheinander",
+    "description": "thrown into a state of confusion or uncertainty",
+    "description_de": "in einen Zustand der Verwirrung oder Unsicherheit versetzt",
+    "image": "images/discombobulated.png",
+    "x": -30,
+    "y": 25
+  },
+  {
+    "id": "discomfort",
+    "title": "Discomfort",
+    "title_de": "Unbehagen",
+    "description": "feeling of unease or pain",
+    "description_de": "Gefühl von Unruhe oder Schmerz",
+    "image": "images/discomfort.png",
+    "x": -45,
+    "y": -10
+  },
+  {
+    "id": "disconnected",
+    "title": "Disconnected",
+    "title_de": "Abgekoppelt",
+    "description": "feeling separate from others",
+    "description_de": "sich von anderen getrennt fühlen",
+    "image": "images/disconnected.png",
+    "x": -50,
+    "y": -45
+  },
+  {
+    "id": "discontented",
+    "title": "Discontented",
+    "title_de": "Unzufrieden",
+    "description": "dissatisfied with your circumstances",
+    "description_de": "mit den eigenen Umständen unzufrieden",
+    "image": "images/discontented.png",
+    "x": -50,
+    "y": -20
+  },
+  {
+    "id": "discouraged",
+    "title": "Discouraged",
+    "title_de": "Entmutigt",
+    "description": "feeling a loss of confidence and enthusiasm",
+    "description_de": "ein Verlust an Selbstvertrauen und Begeisterung",
+    "image": "images/discouraged.png",
+    "x": -55,
+    "y": -55
+  },
+  {
+    "id": "disenchanted",
+    "title": "Disenchanted",
+    "title_de": "Ernüchtert",
+    "description": "feeling let down by someone or something you once admired",
+    "description_de": "von jemandem oder etwas enttäuscht sein, das du einst bewundert hast",
+    "image": "images/disenchanted.png",
+    "x": -50,
+    "y": -35
+  },
+  {
+    "id": "disengaged",
+    "title": "Disengaged",
+    "title_de": "Abgeschaltet",
+    "description": "feeling like you cannot focus; disinterested",
+    "description_de": "das Gefühl, sich nicht konzentrieren zu können; desinteressiert",
+    "image": "images/disengaged.png",
+    "x": -15,
+    "y": -60
+  },
+  {
+    "id": "disgraced",
+    "title": "Disgraced",
+    "title_de": "Entehrt",
+    "description": "suffering from a loss of a good reputation",
+    "description_de": "unter dem Verlust eines guten Rufs leiden",
+    "image": "images/disgraced.png",
+    "x": -80,
+    "y": -20
+  },
+  {
+    "id": "disgruntled",
+    "title": "Disgruntled",
+    "title_de": "Verstimmt",
+    "description": "feeling annoyed and disappointed",
+    "description_de": "sich geärgert und enttäuscht fühlen",
+    "image": "images/disgruntled.png",
+    "x": -55,
+    "y": 35
+  },
+  {
+    "id": "disgusted",
+    "title": "Disgusted",
+    "title_de": "Angewidert",
+    "description": "feeling a strong dislike of someone or something",
+    "description_de": "eine starke Abneigung gegen jemanden oder etwas empfinden",
+    "image": "images/disgusted.png",
+    "x": -75,
+    "y": 25
+  },
+  {
+    "id": "disheartened",
+    "title": "Disheartened",
+    "title_de": "Mutlos",
+    "description": "loss of resolve or determination",
+    "description_de": "Verlust an Entschlossenheit oder Tatkraft",
+    "image": "images/disheartened.png",
+    "x": -60,
+    "y": -50
+  },
+  {
+    "id": "disillusioned",
+    "title": "Disillusioned",
+    "title_de": "Desillusioniert",
+    "description": "disappointed in someone who has not lived up to your belief in them",
+    "description_de": "enttäuscht von jemandem, der deinem Bild von ihm nicht entsprochen hat",
+    "image": "images/disillusioned.png",
+    "x": -55,
+    "y": -25
+  },
+  {
+    "id": "dispirited",
+    "title": "Dispirited",
+    "title_de": "Mutlos",
+    "description": "having lost enthusiasm and hope",
+    "description_de": "Begeisterung und Hoffnung verloren haben",
+    "image": "images/dispirited.png",
+    "x": -65,
+    "y": -60
+  },
+  {
+    "id": "displeased",
+    "title": "Displeased",
+    "title_de": "Missvergnügt",
+    "description": "feeling unhappy, dissatisfied, or disapproving",
+    "description_de": "sich unglücklich, unzufrieden oder missbilligend fühlen",
+    "image": "images/displeased.png",
+    "x": -45,
+    "y": 10
+  },
+  {
+    "id": "disrespected",
+    "title": "Disrespected",
+    "title_de": "Respektlos behandelt",
+    "description": "not being treated as if your ideas and feelings matter",
+    "description_de": "nicht so behandelt werden, als würden deine Ideen und Gefühle zählen",
+    "image": "images/disrespected.png",
+    "x": -70,
+    "y": 20
+  },
+  {
+    "id": "dissatisfied",
+    "title": "Dissatisfied",
+    "title_de": "Unzufrieden",
+    "description": "unhappy with someone or something",
+    "description_de": "unglücklich mit jemandem oder etwas",
+    "image": "images/dissatisfied.png",
+    "x": -50,
+    "y": -5
+  },
+  {
+    "id": "distracted",
+    "title": "Distracted",
+    "title_de": "Abgelenkt",
+    "description": "feeling diverted or far away from the present focus",
+    "description_de": "innerlich weggelenkt oder weit weg von der gegenwärtigen Aufmerksamkeit",
+    "image": "images/distracted.png",
+    "x": -10,
+    "y": 15
+  },
+  {
+    "id": "distressed",
+    "title": "Distressed",
+    "title_de": "Gequält",
+    "description": "feeling unwell and agitated physiologically, can have different causes (emotional pain, threat, loss, etc.)",
+    "description_de": "sich körperlich unwohl und aufgewühlt fühlen, mit unterschiedlichen Ursachen (seelischer Schmerz, Bedrohung, Verlust usw.)",
+    "image": "images/distressed.png",
+    "x": -80,
+    "y": 65
+  },
+  {
+    "id": "down",
+    "title": "Down",
+    "title_de": "Bedrückt",
+    "description": "feeling sad and like you have little energy",
+    "description_de": "sich traurig und antriebslos fühlen",
+    "image": "images/down.png",
+    "x": -50,
+    "y": -75
+  },
+  {
+    "id": "dread",
+    "title": "Dread",
+    "title_de": "Grauen",
+    "description": "anxiety because of expecting something unpleasant or upsetting",
+    "description_de": "Angst, weil du etwas Unangenehmes oder Aufwühlendes erwartest",
+    "image": "images/dread.png",
+    "x": -80,
+    "y": 55
+  },
+  {
+    "id": "dumbfounded",
+    "title": "Dumbfounded",
+    "title_de": "Sprachlos",
+    "description": "being speechless with shock",
+    "description_de": "vor Schock kein Wort herausbringen",
+    "image": "images/dumbfounded.png",
+    "x": -15,
+    "y": 50
+  },
+  {
+    "id": "dysregulated",
+    "title": "Dysregulated",
+    "title_de": "Dysreguliert",
+    "description": "feeling you can't steady your emotions",
+    "description_de": "das Gefühl, die eigenen Gefühle nicht aussteuern zu können",
+    "image": "images/dysregulated.png",
+    "x": -65,
+    "y": 50
+  },
+  {
+    "id": "eager",
+    "title": "Eager",
+    "title_de": "Eifrig",
+    "description": "impatiently wanting to do or get something",
+    "description_de": "ungeduldig etwas tun oder bekommen wollen",
+    "image": "images/eager.png",
+    "x": 60,
+    "y": 75
+  },
+  {
+    "id": "ecstatic",
+    "title": "Ecstatic",
+    "title_de": "Ekstatisch",
+    "description": "feeling the greatest amount of joy or happiness",
+    "description_de": "das größte Maß an Freude oder Glück empfinden",
+    "image": "images/ecstatic.png",
+    "x": 95,
+    "y": 90
+  },
+  {
+    "id": "elated",
+    "title": "Elated",
+    "title_de": "Hochgestimmt",
+    "description": "very joyful, proud, or enthusiastic",
+    "description_de": "sehr freudig, stolz oder begeistert",
+    "image": "images/elated.png",
+    "x": 85,
+    "y": 80
+  },
+  {
+    "id": "embarrassed",
+    "title": "Embarrassed",
+    "title_de": "Verlegen",
+    "description": "self-conscious and uncomfortable about how you think others are perceiving you",
+    "description_de": "befangen und unbehaglich darüber, wie andere dich wahrnehmen könnten",
+    "image": "images/embarrassed.png",
+    "x": -55,
+    "y": 25
+  },
+  {
+    "id": "empathetic",
+    "title": "Empathetic",
+    "title_de": "Einfühlsam",
+    "description": "understanding and temporarily sharing the feelings of someone else, whether positive or negative (e.g., sharing in happiness or sorrow)",
+    "description_de": "die Gefühle eines anderen verstehen und vorübergehend teilen – ob positiv oder negativ (z. B. Freude oder Kummer teilen)",
+    "image": "images/empathetic.png",
+    "x": 55,
+    "y": 5
+  },
+  {
+    "id": "empowered",
+    "title": "Empowered",
+    "title_de": "Gestärkt",
+    "description": "feeling stronger or more confident due to someone or something that happened",
+    "description_de": "sich durch etwas oder jemanden stärker oder selbstbewusster fühlen",
+    "image": "images/empowered.png",
+    "x": 75,
+    "y": 65
+  },
+  {
+    "id": "empty",
+    "title": "Empty",
+    "title_de": "Leer",
+    "description": "lacking meaning or connection",
+    "description_de": "ohne Sinn oder Verbindung",
+    "image": "images/empty.png",
+    "x": -65,
+    "y": -75
+  },
+  {
+    "id": "enchanted",
+    "title": "Enchanted",
+    "title_de": "Verzaubert",
+    "description": "filled with delight",
+    "description_de": "voller Entzücken",
+    "image": "images/enchanted.png",
+    "x": 80,
+    "y": 35
+  },
+  {
+    "id": "encouraged",
+    "title": "Encouraged",
+    "title_de": "Ermutigt",
+    "description": "feeling supported and hopeful with a sense of increasing confidence",
+    "description_de": "sich unterstützt und hoffnungsvoll mit wachsendem Selbstvertrauen fühlen",
+    "image": "images/encouraged.png",
+    "x": 65,
+    "y": 40
+  },
+  {
+    "id": "energized",
+    "title": "Energized",
+    "title_de": "Tatkräftig",
+    "description": "feeling like you are wide awake and ready to get up and go",
+    "description_de": "sich hellwach und bereit fühlen, durchzustarten",
+    "image": "images/energized.png",
+    "x": 70,
+    "y": 90
+  },
+  {
+    "id": "engaged",
+    "title": "Engaged",
+    "title_de": "Engagiert",
+    "description": "paying full attention or participating fully in something",
+    "description_de": "volle Aufmerksamkeit schenken oder sich voll in etwas einbringen",
+    "image": "images/engaged.png",
+    "x": 55,
+    "y": 50
+  },
+  {
+    "id": "engrossed",
+    "title": "Engrossed",
+    "title_de": "Vertieft",
+    "description": "fully focused on someone or something",
+    "description_de": "ganz auf jemanden oder etwas konzentriert",
+    "image": "images/engrossed.png",
+    "x": 50,
+    "y": 30
+  },
+  {
+    "id": "enjoyment",
+    "title": "Enjoyment",
+    "title_de": "Freude",
+    "description": "taking pleasure in an activity or a moment",
+    "description_de": "Vergnügen an einer Tätigkeit oder einem Augenblick haben",
+    "image": "images/enjoyment.png",
+    "x": 75,
+    "y": 45
+  },
+  {
+    "id": "enraged",
+    "title": "Enraged",
+    "title_de": "Erzürnt",
+    "description": "made furious by something; filled with extreme anger",
+    "description_de": "über etwas in Rage geraten; voller extremer Wut",
+    "image": "images/enraged.png",
+    "x": -90,
+    "y": 95
+  },
+  {
+    "id": "enraptured",
+    "title": "Enraptured",
+    "title_de": "Hingerissen",
+    "description": "something that gives you great pleasure or joy",
+    "description_de": "etwas, das dir große Freude oder Lust bereitet",
+    "image": "images/enraptured.png",
+    "x": 85,
+    "y": 55
+  },
+  {
+    "id": "enthralled",
+    "title": "Enthralled",
+    "title_de": "Gefesselt",
+    "description": "feeling delighted and captivated by something",
+    "description_de": "sich von etwas entzückt und in den Bann gezogen fühlen",
+    "image": "images/enthralled.png",
+    "x": 75,
+    "y": 30
+  },
+  {
+    "id": "enthusiastic",
+    "title": "Enthusiastic",
+    "title_de": "Begeistert",
+    "description": "highly interested in an idea or activity",
+    "description_de": "stark an einer Idee oder Tätigkeit interessiert",
+    "image": "images/enthusiastic.png",
+    "x": 75,
+    "y": 80
+  },
+  {
+    "id": "envious",
+    "title": "Envious",
+    "title_de": "Neidisch",
+    "description": "feelings of desire for something that someone else has",
+    "description_de": "Gefühle des Verlangens nach etwas, das ein anderer hat",
+    "image": "images/envious.png",
+    "x": -45,
+    "y": 25
+  },
+  {
+    "id": "euphoric",
+    "title": "Euphoric",
+    "title_de": "Euphorisch",
+    "description": "intense happiness and a sense of wellbeing",
+    "description_de": "intensives Glück und ein Gefühl des Wohlbefindens",
+    "image": "images/euphoric.png",
+    "x": 95,
+    "y": 85
+  },
+  {
+    "id": "even_tempered",
+    "title": "Even-tempered",
+    "title_de": "Gleichmütig",
+    "description": "feeling centered and balanced, not easily annoyed or angered",
+    "description_de": "sich zentriert und ausgeglichen fühlen, nicht leicht zu verärgern oder wütend zu machen",
+    "image": "images/even_tempered.png",
+    "x": 50,
+    "y": -40
+  },
+  {
+    "id": "exasperated",
+    "title": "Exasperated",
+    "title_de": "Zutiefst genervt",
+    "description": "experiencing intense irritation",
+    "description_de": "intensive Gereiztheit erleben",
+    "image": "images/exasperated.png",
+    "x": -65,
+    "y": 60
+  },
+  {
+    "id": "excited",
+    "title": "Excited",
+    "title_de": "Aufgeregt",
+    "description": "enthusiastic about something in the future",
+    "description_de": "begeistert über etwas in der Zukunft",
+    "image": "images/excited.png",
+    "x": 80,
+    "y": 85
+  },
+  {
+    "id": "excluded",
+    "title": "Excluded",
+    "title_de": "Ausgeschlossen",
+    "description": "feeling left out and unwanted from a desired group",
+    "description_de": "sich aus einer gewünschten Gruppe außen vor und unerwünscht fühlen",
+    "image": "images/excluded.png",
+    "x": -75,
+    "y": -25
+  },
+  {
+    "id": "exhausted",
+    "title": "Exhausted",
+    "title_de": "Erschöpft",
+    "description": "feeling depleted of all energy",
+    "description_de": "völlig kraftlos",
+    "image": "images/exhausted.png",
+    "x": -40,
+    "y": -95
+  },
+  {
+    "id": "exhilarated",
+    "title": "Exhilarated",
+    "title_de": "Berauscht",
+    "description": "in high spirits; cheerful and invigorated",
+    "description_de": "bester Laune; fröhlich und belebt",
+    "image": "images/exhilarated.png",
+    "x": 85,
+    "y": 90
+  },
+  {
+    "id": "fascinated",
+    "title": "Fascinated",
+    "title_de": "Fasziniert",
+    "description": "strongly attracted and interested in something",
+    "description_de": "stark angezogen und an etwas interessiert",
+    "image": "images/fascinated.png",
+    "x": 65,
+    "y": 55
+  },
+  {
+    "id": "fatigued",
+    "title": "Fatigued",
+    "title_de": "Ermüdet",
+    "description": "feeling physically drained",
+    "description_de": "sich körperlich ausgelaugt fühlen",
+    "image": "images/fatigued.png",
+    "x": -30,
+    "y": -85
+  },
+  {
+    "id": "flabbergasted",
+    "title": "Flabbergasted",
+    "title_de": "Platt",
+    "description": "feeling intense surprise or shock",
+    "description_de": "intensive Überraschung oder einen Schock empfinden",
+    "image": "images/flabbergasted.png",
+    "x": -10,
+    "y": 80
+  },
+  {
+    "id": "focused",
+    "title": "Focused",
+    "title_de": "Fokussiert",
+    "description": "engaged in only one idea or activity",
+    "description_de": "nur mit einem einzigen Gedanken oder einer Tätigkeit beschäftigt",
+    "image": "images/focused.png",
+    "x": 35,
+    "y": 35
+  },
+  {
+    "id": "fomo",
+    "title": "Fomo",
+    "title_de": "Fomo",
+    "description": "fear of missing out",
+    "description_de": "Angst, etwas zu verpassen",
+    "image": "images/fomo.png",
+    "x": -50,
+    "y": 40
+  },
+  {
+    "id": "foolish",
+    "title": "Foolish",
+    "title_de": "Töricht",
+    "description": "feeling self-conscious after doing something unwise",
+    "description_de": "sich nach einer unklugen Handlung befangen fühlen",
+    "image": "images/foolish.png",
+    "x": -45,
+    "y": 5
+  },
+  {
+    "id": "forlorn",
+    "title": "Forlorn",
+    "title_de": "Verlassen",
+    "description": "feeling both sad and alone",
+    "description_de": "sich zugleich traurig und allein fühlen",
+    "image": "images/forlorn.png",
+    "x": -75,
+    "y": -55
+  },
+  {
+    "id": "fragile",
+    "title": "Fragile",
+    "title_de": "Zerbrechlich",
+    "description": "feeling delicate and like you could easily break",
+    "description_de": "sich zart und wie leicht zerbrechbar fühlen",
+    "image": "images/fragile.png",
+    "x": -55,
+    "y": -40
+  },
+  {
+    "id": "frazzled",
+    "title": "Frazzled",
+    "title_de": "Überreizt",
+    "description": "feeling exhausted, disorganized, and emotionally frayed",
+    "description_de": "sich erschöpft, unorganisiert und emotional angegriffen fühlen",
+    "image": "images/frazzled.png",
+    "x": -65,
+    "y": 15
+  },
+  {
+    "id": "frightened",
+    "title": "Frightened",
+    "title_de": "Verschreckt",
+    "description": "afraid or fearful",
+    "description_de": "ängstlich oder furchtsam",
+    "image": "images/frightened.png",
+    "x": -75,
+    "y": 75
+  },
+  {
+    "id": "frozen",
+    "title": "Frozen",
+    "title_de": "Erstarrt",
+    "description": "feeling you cannot act due to overwhelming anxiety or fear",
+    "description_de": "das Gefühl, vor überwältigender Angst oder Furcht nicht handeln zu können",
+    "image": "images/frozen.png",
+    "x": -70,
+    "y": -45
+  },
+  {
+    "id": "frustrated",
+    "title": "Frustrated",
+    "title_de": "Frustriert",
+    "description": "upset because you cannot do something you want to do",
+    "description_de": "verärgert, weil du etwas, das du tun möchtest, nicht tun kannst",
+    "image": "images/frustrated.png",
+    "x": -60,
+    "y": 55
+  },
+  {
+    "id": "fulfilled",
+    "title": "Fulfilled",
+    "title_de": "Erfüllt",
+    "description": "feeling like you have accomplished important personal goals or have become the person you want to be",
+    "description_de": "das Gefühl, wichtige persönliche Ziele erreicht zu haben oder der Mensch geworden zu sein, der du sein willst",
+    "image": "images/fulfilled.png",
+    "x": 85,
+    "y": 5
+  },
+  {
+    "id": "furious",
+    "title": "Furious",
+    "title_de": "Rasend",
+    "description": "full of extreme or wild anger",
+    "description_de": "voller extremer oder wilder Wut",
+    "image": "images/furious.png",
+    "x": -85,
+    "y": 90
+  },
+  {
+    "id": "gaslit",
+    "title": "Gaslit",
+    "title_de": "Verunsichert",
+    "description": "feeling manipulated by someone second guessing your reality",
+    "description_de": "das Gefühl, von jemandem manipuliert zu werden, der deine Realität infrage stellt",
+    "image": "images/gaslit.png",
+    "x": -80,
+    "y": 10
+  },
+  {
+    "id": "ghosted",
+    "title": "Ghosted",
+    "title_de": "Ignoriert",
+    "description": "being cut off from all communication without explanation",
+    "description_de": "ohne Erklärung von jeglicher Kommunikation abgeschnitten werden",
+    "image": "images/ghosted.png",
+    "x": -70,
+    "y": -30
+  },
+  {
+    "id": "glad",
+    "title": "Glad",
+    "title_de": "Froh",
+    "description": "feeling pleased, satisfied, or grateful",
+    "description_de": "sich erfreut, zufrieden oder dankbar fühlen",
+    "image": "images/glad.png",
+    "x": 70,
+    "y": 25
+  },
+  {
+    "id": "glowing",
+    "title": "Glowing",
+    "title_de": "Strahlend",
+    "description": "very enthusiastic and joyful",
+    "description_de": "sehr begeistert und freudig",
+    "image": "images/glowing.png",
+    "x": 80,
+    "y": 50
+  },
+  {
+    "id": "glum",
+    "title": "Glum",
+    "title_de": "Trübselig",
+    "description": "feeling displeased; pessimistic about future events",
+    "description_de": "sich missmutig fühlen; pessimistisch in Bezug auf künftige Ereignisse",
+    "image": "images/glum.png",
+    "x": -55,
+    "y": -50
+  },
+  {
+    "id": "good",
+    "title": "Good",
+    "title_de": "Gut",
+    "description": "feeling positive, like things are just fine",
+    "description_de": "sich positiv fühlen, als sei einfach alles in Ordnung",
+    "image": "images/good.png",
+    "x": 60,
+    "y": 10
+  },
+  {
+    "id": "goofy",
+    "title": "Goofy",
+    "title_de": "Albern",
+    "description": "feeling silly and playful",
+    "description_de": "sich närrisch und verspielt fühlen",
+    "image": "images/goofy.png",
+    "x": 70,
+    "y": 70
+  },
+  {
+    "id": "grateful",
+    "title": "Grateful",
+    "title_de": "Dankbar",
+    "description": "appreciative of something or someone",
+    "description_de": "etwas oder jemanden zu schätzen wissen",
+    "image": "images/grateful.png",
+    "x": 80,
+    "y": 15
+  },
+  {
+    "id": "grief",
+    "title": "Grief",
+    "title_de": "Trauer",
+    "description": "experiencing distress when losing someone or something important",
+    "description_de": "Not erleben, wenn man jemanden oder etwas Wichtiges verliert",
+    "image": "images/grief.png",
+    "x": -85,
+    "y": -55
+  },
+  {
+    "id": "groggy",
+    "title": "Groggy",
+    "title_de": "Dösig",
+    "description": "sleepy, drowsy, confused, and slow to react",
+    "description_de": "schläfrig, benommen, verwirrt und langsam in der Reaktion",
+    "image": "images/groggy.png",
+    "x": -20,
+    "y": -85
+  },
+  {
+    "id": "grounded",
+    "title": "Grounded",
+    "title_de": "Geerdet",
+    "description": "mentally and emotionally stable, as if you are realistically assessing the moment",
+    "description_de": "geistig und emotional stabil, als würdest du den Moment realistisch einschätzen",
+    "image": "images/grounded.png",
+    "x": 55,
+    "y": -35
+  },
+  {
+    "id": "grumpy",
+    "title": "Grumpy",
+    "title_de": "Mürrisch",
+    "description": "feeling bad-tempered and easily annoyed",
+    "description_de": "schlecht gelaunt und leicht reizbar",
+    "image": "images/grumpy.png",
+    "x": -50,
+    "y": 20
+  },
+  {
+    "id": "guilty",
+    "title": "Guilty",
+    "title_de": "Schuldig",
+    "description": "feeling responsible for a specific wrongdoing",
+    "description_de": "sich für ein bestimmtes Fehlverhalten verantwortlich fühlen",
+    "image": "images/guilty.png",
+    "x": -65,
+    "y": -15
+  },
+  {
+    "id": "happy",
+    "title": "Happy",
+    "title_de": "Glücklich",
+    "description": "very pleased and filled with joy",
+    "description_de": "sehr erfreut und voller Freude",
+    "image": "images/happy.png",
+    "x": 85,
+    "y": 55
+  },
+  {
+    "id": "hate",
+    "title": "Hate",
+    "title_de": "Hass",
+    "description": "intense dislike for something or someone",
+    "description_de": "heftige Abneigung gegen etwas oder jemanden",
+    "image": "images/hate.png",
+    "x": -90,
+    "y": 65
+  },
+  {
+    "id": "heard",
+    "title": "Heard",
+    "title_de": "Gehört",
+    "description": "feeling listened to",
+    "description_de": "das Gefühl, dass dir zugehört wird",
+    "image": "images/heard.png",
+    "x": 65,
+    "y": 0
+  },
+  {
+    "id": "heartbroken",
+    "title": "Heartbroken",
+    "title_de": "Am Boden zerstört",
+    "description": "suffering from overwhelming distress usually when losing a relationship",
+    "description_de": "unter überwältigendem Kummer leiden, meist beim Verlust einer Beziehung",
+    "image": "images/heartbroken.png",
+    "x": -90,
+    "y": -45
+  },
+  {
+    "id": "helpless",
+    "title": "Helpless",
+    "title_de": "Hilflos",
+    "description": "feeling like there's nothing you can do",
+    "description_de": "das Gefühl, nichts tun zu können",
+    "image": "images/helpless.png",
+    "x": -65,
+    "y": -55
+  },
+  {
+    "id": "hesitant",
+    "title": "Hesitant",
+    "title_de": "Zögerlich",
+    "description": "unsure or slow in thinking, acting, or speaking",
+    "description_de": "unsicher oder langsam im Denken, Handeln oder Sprechen",
+    "image": "images/hesitant.png",
+    "x": -25,
+    "y": -15
+  },
+  {
+    "id": "hollow",
+    "title": "Hollow",
+    "title_de": "Hohl",
+    "description": "feeling that something is missing",
+    "description_de": "das Gefühl, dass etwas fehlt",
+    "image": "images/hollow.png",
+    "x": -60,
+    "y": -70
+  },
+  {
+    "id": "homesick",
+    "title": "Homesick",
+    "title_de": "Heimweh",
+    "description": "longing for a familiarity of home when away",
+    "description_de": "Sehnsucht nach der Vertrautheit von Zuhause, wenn man fort ist",
+    "image": "images/homesick.png",
+    "x": -45,
+    "y": -40
+  },
+  {
+    "id": "hopeful",
+    "title": "Hopeful",
+    "title_de": "Hoffnungsvoll",
+    "description": "optimistic that something good will happen",
+    "description_de": "zuversichtlich, dass etwas Gutes geschehen wird",
+    "image": "images/hopeful.png",
+    "x": 65,
+    "y": 35
+  },
+  {
+    "id": "hopeless",
+    "title": "Hopeless",
+    "title_de": "Hoffnungslos",
+    "description": "feel completely defeated and in despair about the future",
+    "description_de": "sich völlig geschlagen und verzweifelt in Bezug auf die Zukunft fühlen",
+    "image": "images/hopeless.png",
+    "x": -85,
+    "y": -75
+  },
+  {
+    "id": "horrified",
+    "title": "Horrified",
+    "title_de": "Entsetzt",
+    "description": "experiencing intense fear or disgust",
+    "description_de": "intensive Angst oder Ekel erleben",
+    "image": "images/horrified.png",
+    "x": -85,
+    "y": 75
+  },
+  {
+    "id": "humiliated",
+    "title": "Humiliated",
+    "title_de": "Gedemütigt",
+    "description": "feeling exposed and foolish in front of others",
+    "description_de": "sich vor anderen bloßgestellt und lächerlich fühlen",
+    "image": "images/humiliated.png",
+    "x": -80,
+    "y": 15
+  },
+  {
+    "id": "hurting",
+    "title": "Hurting",
+    "title_de": "Schmerzend",
+    "description": "experiencing physical or emotional pain",
+    "description_de": "körperlichen oder seelischen Schmerz erleben",
+    "image": "images/hurting.png",
+    "x": -75,
+    "y": -25
+  },
+  {
+    "id": "hyper",
+    "title": "Hyper",
+    "title_de": "Aufgedreht",
+    "description": "feeling energetic and like you want to move around",
+    "description_de": "voller Energie und mit dem Drang, sich zu bewegen",
+    "image": "images/hyper.png",
+    "x": 45,
+    "y": 95
+  },
+  {
+    "id": "icky",
+    "title": "Icky",
+    "title_de": "Widerlich",
+    "description": "feeling something is distasteful or disgusting",
+    "description_de": "das Gefühl, etwas sei abstoßend oder ekelhaft",
+    "image": "images/icky.png",
+    "x": -60,
+    "y": 5
+  },
+  {
+    "id": "impassioned",
+    "title": "Impassioned",
+    "title_de": "Leidenschaftlich",
+    "description": "filled with lots of emotion",
+    "description_de": "voller starker Gefühle",
+    "image": "images/impassioned.png",
+    "x": 40,
+    "y": 75
+  },
+  {
+    "id": "imperturbable",
+    "title": "Imperturbable",
+    "title_de": "Unerschütterlich",
+    "description": "feeling in control of yourself and the situation, composed and unruffled",
+    "description_de": "sich und die Lage im Griff haben, gefasst und unbeeindruckt",
+    "image": "images/imperturbable.png",
+    "x": 60,
+    "y": -50
+  },
+  {
+    "id": "in_love",
+    "title": "In love",
+    "title_de": "Verliebt",
+    "description": "feeling a strong emotional attachment, often romantic and sexual",
+    "description_de": "eine starke emotionale Bindung spüren, oft romantisch und sexuell",
+    "image": "images/in_love.png",
+    "x": 95,
+    "y": 50
+  },
+  {
+    "id": "inadequate",
+    "title": "Inadequate",
+    "title_de": "Unzureichend",
+    "description": "feeling that who you are is insufficient or lacking in some way",
+    "description_de": "das Gefühl, dass das, was du bist, in irgendeiner Weise nicht genügt oder fehlt",
+    "image": "images/inadequate.png",
+    "x": -65,
+    "y": -40
+  },
+  {
+    "id": "included",
+    "title": "Included",
+    "title_de": "Einbezogen",
+    "description": "feeling like you're part of a group",
+    "description_de": "das Gefühl, Teil einer Gruppe zu sein",
+    "image": "images/included.png",
+    "x": 70,
+    "y": 15
+  },
+  {
+    "id": "incompetent",
+    "title": "Incompetent",
+    "title_de": "Inkompetent",
+    "description": "feeling you do not have what it takes to accomplish a task",
+    "description_de": "das Gefühl, nicht das Zeug zu haben, eine Aufgabe zu bewältigen",
+    "image": "images/incompetent.png",
+    "x": -60,
+    "y": -35
+  },
+  {
+    "id": "indecisive",
+    "title": "Indecisive",
+    "title_de": "Unentschlossen",
+    "description": "feeling unable to make a decision due to conflicting emotions",
+    "description_de": "sich wegen widerstreitender Gefühle außerstande fühlen, eine Entscheidung zu treffen",
+    "image": "images/indecisive.png",
+    "x": -25,
+    "y": 5
+  },
+  {
+    "id": "indifferent",
+    "title": "Indifferent",
+    "title_de": "Gleichgültig",
+    "description": "not caring or interested",
+    "description_de": "ohne Anteilnahme oder Interesse",
+    "image": "images/indifferent.png",
+    "x": -10,
+    "y": -65
+  },
+  {
+    "id": "indignant",
+    "title": "Indignant",
+    "title_de": "Empört",
+    "description": "feeling angry and disgusted when unfairly treated",
+    "description_de": "wütend und angewidert bei ungerechter Behandlung",
+    "image": "images/indignant.png",
+    "x": -70,
+    "y": 65
+  },
+  {
+    "id": "infatuated",
+    "title": "Infatuated",
+    "title_de": "Vernarrt",
+    "description": "having intense interest in someone or something at the beginning of a relationship; this feeling will grow into love or dissipate over time",
+    "description_de": "starkes Interesse an jemandem oder etwas zu Beginn einer Beziehung; dieses Gefühl wächst zu Liebe oder verfliegt mit der Zeit",
+    "image": "images/infatuated.png",
+    "x": 75,
+    "y": 65
+  },
+  {
+    "id": "insecure",
+    "title": "Insecure",
+    "title_de": "Unsicher",
+    "description": "feeling uncertain and unconfident about yourself",
+    "description_de": "unsicher und ohne Selbstvertrauen in Bezug auf sich selbst",
+    "image": "images/insecure.png",
+    "x": -55,
+    "y": -10
+  },
+  {
+    "id": "inspired",
+    "title": "Inspired",
+    "title_de": "Inspiriert",
+    "description": "affected powerfully by something in a way that motivates you to do something",
+    "description_de": "von etwas so stark berührt, dass es dich zum Handeln antreibt",
+    "image": "images/inspired.png",
+    "x": 75,
+    "y": 60
+  },
+  {
+    "id": "interested",
+    "title": "Interested",
+    "title_de": "Interessiert",
+    "description": "being attracted to something and wanting to learn about it",
+    "description_de": "von etwas angezogen sein und mehr darüber erfahren wollen",
+    "image": "images/interested.png",
+    "x": 50,
+    "y": 35
+  },
+  {
+    "id": "invalidated",
+    "title": "Invalidated",
+    "title_de": "Abgewertet",
+    "description": "feeling like you or your opinions were wiped away",
+    "description_de": "das Gefühl, als seien du oder deine Meinungen einfach weggewischt worden",
+    "image": "images/invalidated.png",
+    "x": -70,
+    "y": -5
+  },
+  {
+    "id": "irate",
+    "title": "Irate",
+    "title_de": "Zornig",
+    "description": "feeling like your anger is almost out of control",
+    "description_de": "das Gefühl, dass deine Wut kaum noch zu bremsen ist",
+    "image": "images/irate.png",
+    "x": -85,
+    "y": 85
+  },
+  {
+    "id": "irked",
+    "title": "Irked",
+    "title_de": "Verärgert",
+    "description": "feeling leery and impatient",
+    "description_de": "misstrauisch und ungeduldig",
+    "image": "images/irked.png",
+    "x": -45,
+    "y": 40
+  },
+  {
+    "id": "irritable",
+    "title": "Irritable",
+    "title_de": "Reizbar",
+    "description": "feeling easily bothered or angered",
+    "description_de": "leicht zu stören oder wütend zu machen",
+    "image": "images/irritable.png",
+    "x": -50,
+    "y": 35
+  },
+  {
+    "id": "irritated",
+    "title": "Irritated",
+    "title_de": "Gereizt",
+    "description": "slightly angry with or annoyed by an action or event",
+    "description_de": "leicht wütend oder verärgert über eine Handlung oder ein Ereignis",
+    "image": "images/irritated.png",
+    "x": -45,
+    "y": 30
+  },
+  {
+    "id": "isolated",
+    "title": "Isolated",
+    "title_de": "Isoliert",
+    "description": "feeling like you're cut off from others",
+    "description_de": "das Gefühl, von anderen abgeschnitten zu sein",
+    "image": "images/isolated.png",
+    "x": -65,
+    "y": -50
+  },
+  {
+    "id": "jealous",
+    "title": "Jealous",
+    "title_de": "Eifersüchtig",
+    "description": "threatened that you're losing an important relationship to someone else",
+    "description_de": "bedroht, eine wichtige Beziehung an jemand anderen zu verlieren",
+    "image": "images/jealous.png",
+    "x": -60,
+    "y": 45
+  },
+  {
+    "id": "jilted",
+    "title": "Jilted",
+    "title_de": "Verschmäht",
+    "description": "feeling deeply rejected after being suddenly left by a romantic partner",
+    "description_de": "tief zurückgewiesen, nachdem ein Liebespartner dich plötzlich verlassen hat",
+    "image": "images/jilted.png",
+    "x": -80,
+    "y": -20
+  },
+  {
+    "id": "jittery",
+    "title": "Jittery",
+    "title_de": "Nervös",
+    "description": "feeling on edge and jumpy",
+    "description_de": "aufgedreht und schreckhaft",
+    "image": "images/jittery.png",
+    "x": -40,
+    "y": 75
+  },
+  {
+    "id": "joyful",
+    "title": "Joyful",
+    "title_de": "Freudig",
+    "description": "feeling pleasure and in high spirits",
+    "description_de": "Freude empfinden und bester Stimmung sein",
+    "image": "images/joyful.png",
+    "x": 85,
+    "y": 70
+  },
+  {
+    "id": "judged",
+    "title": "Judged",
+    "title_de": "Verurteilt",
+    "description": "to feel the weight of someone's opinion and judgment of you",
+    "description_de": "das Gewicht der Meinung und des Urteils eines anderen über dich spüren",
+    "image": "images/judged.png",
+    "x": -60,
+    "y": 15
+  },
+  {
+    "id": "lazy",
+    "title": "Lazy",
+    "title_de": "Träge",
+    "description": "lacking the motivation to invest energy and take action",
+    "description_de": "ohne Antrieb, Energie aufzuwenden und aktiv zu werden",
+    "image": "images/lazy.png",
+    "x": -10,
+    "y": -80
+  },
+  {
+    "id": "letdown",
+    "title": "Letdown",
+    "title_de": "Enttäuschung",
+    "description": "feeling when someone or something you were counting on does not come through",
+    "description_de": "das Gefühl, wenn jemand oder etwas, worauf du gezählt hast, nicht hält, was es verspricht",
+    "image": "images/letdown.png",
+    "x": -60,
+    "y": -35
+  },
+  {
+    "id": "livid",
+    "title": "Livid",
+    "title_de": "Tobend",
+    "description": "feeling furious about something or someone",
+    "description_de": "wütend über jemanden oder etwas",
+    "image": "images/livid.png",
+    "x": -85,
+    "y": 80
+  },
+  {
+    "id": "lonely",
+    "title": "Lonely",
+    "title_de": "Einsam",
+    "description": "feeling sad because you are alone or disconnected",
+    "description_de": "traurig, weil du allein oder ohne Verbindung bist",
+    "image": "images/lonely.png",
+    "x": -70,
+    "y": -65
+  },
+  {
+    "id": "longing",
+    "title": "Longing",
+    "title_de": "Sehnsucht",
+    "description": "strong, persistent desire; especially for something distant or unattainable",
+    "description_de": "starkes, anhaltendes Verlangen; besonders nach etwas Fernem oder Unerreichbarem",
+    "image": "images/longing.png",
+    "x": -25,
+    "y": -30
+  },
+  {
+    "id": "lost",
+    "title": "Lost",
+    "title_de": "Verloren",
+    "description": "feeling uncomfortably alone and lacking direction",
+    "description_de": "sich unangenehm allein und orientierungslos fühlen",
+    "image": "images/lost.png",
+    "x": -55,
+    "y": -45
+  },
+  {
+    "id": "loved",
+    "title": "Loved",
+    "title_de": "Geliebt",
+    "description": "feeling like someone cares deeply for you",
+    "description_de": "das Gefühl, dass jemand tief für dich sorgt",
+    "image": "images/loved.png",
+    "x": 90,
+    "y": 20
+  },
+  {
+    "id": "lovesick",
+    "title": "Lovesick",
+    "title_de": "Liebeskrank",
+    "description": "daydreaming about or missing someone you love",
+    "description_de": "von jemandem träumen oder jemanden vermissen, den du liebst",
+    "image": "images/lovesick.png",
+    "x": -15,
+    "y": -35
+  },
+  {
+    "id": "loving",
+    "title": "Loving",
+    "title_de": "Liebevoll",
+    "description": "feeling love toward someone",
+    "description_de": "Liebe für jemanden empfinden",
+    "image": "images/loving.png",
+    "x": 85,
+    "y": 30
+  },
+  {
+    "id": "mad",
+    "title": "Mad",
+    "title_de": "Sauer",
+    "description": "feeling intensely angry",
+    "description_de": "heftige Wut empfinden",
+    "image": "images/mad.png",
+    "x": -75,
+    "y": 85
+  },
+  {
+    "id": "malaised",
+    "title": "Malaised",
+    "title_de": "Unpässlich",
+    "description": "being uneasy and unsettled without real explanation",
+    "description_de": "ohne klaren Grund unruhig und unbehaglich",
+    "image": "images/malaised.png",
+    "x": -45,
+    "y": -25
+  },
+  {
+    "id": "meh",
+    "title": "Meh",
+    "title_de": "Na ja",
+    "description": "feeling uninspired or blah",
+    "description_de": "uninspiriert oder flau",
+    "image": "images/meh.png",
+    "x": -15,
+    "y": -55
+  },
+  {
+    "id": "melancholic",
+    "title": "Melancholic",
+    "title_de": "Melancholisch",
+    "description": "feeling low-grade sadness for a while",
+    "description_de": "eine Weile eine leichte Traurigkeit spüren",
+    "image": "images/melancholic.png",
+    "x": -55,
+    "y": -55
+  },
+  {
+    "id": "mellow",
+    "title": "Mellow",
+    "title_de": "Gelassen",
+    "description": "relaxed and laid back; easygoing",
+    "description_de": "entspannt und locker; unkompliziert",
+    "image": "images/mellow.png",
+    "x": 60,
+    "y": -60
+  },
+  {
+    "id": "minimized",
+    "title": "Minimized",
+    "title_de": "Kleingemacht",
+    "description": "feeling diminished or less than others by someone's words or actions",
+    "description_de": "sich durch die Worte oder Taten eines anderen herabgesetzt oder geringer als andere fühlen",
+    "image": "images/minimized.png",
+    "x": -65,
+    "y": -20
+  },
+  {
+    "id": "miserable",
+    "title": "Miserable",
+    "title_de": "Elend",
+    "description": "feeling absolutely awful",
+    "description_de": "sich rundum miserabel fühlen",
+    "image": "images/miserable.png",
+    "x": -85,
+    "y": -60
+  },
+  {
+    "id": "morose",
+    "title": "Morose",
+    "title_de": "Mürrisch",
+    "description": "feeling sad and gloomy",
+    "description_de": "traurig und düster gestimmt",
+    "image": "images/morose.png",
+    "x": -65,
+    "y": -60
+  },
+  {
+    "id": "motivated",
+    "title": "Motivated",
+    "title_de": "Motiviert",
+    "description": "enthusiastic about doing something",
+    "description_de": "begeistert davon, etwas zu tun",
+    "image": "images/motivated.png",
+    "x": 65,
+    "y": 65
+  },
+  {
+    "id": "moved",
+    "title": "Moved",
+    "title_de": "Gerührt",
+    "description": "a sudden feeling that happens after seeing something inspirational or sad",
+    "description_de": "ein plötzliches Gefühl nach etwas Bewegendem, Inspirierendem oder Traurigem",
+    "image": "images/moved.png",
+    "x": 35,
+    "y": 15
+  },
+  {
+    "id": "nauseated",
+    "title": "Nauseated",
+    "title_de": "Übel",
+    "description": "feeling sick with disgust",
+    "description_de": "krank vor Ekel",
+    "image": "images/nauseated.png",
+    "x": -75,
+    "y": -15
+  },
+  {
+    "id": "neglected",
+    "title": "Neglected",
+    "title_de": "Vernachlässigt",
+    "description": "not getting enough care or attention",
+    "description_de": "nicht genug Zuwendung oder Aufmerksamkeit bekommen",
+    "image": "images/neglected.png",
+    "x": -70,
+    "y": -40
+  },
+  {
+    "id": "nervous",
+    "title": "Nervous",
+    "title_de": "Nervös",
+    "description": "jumpy and worried about the future or an uncertain event",
+    "description_de": "hibbelig und besorgt wegen der Zukunft oder eines ungewissen Ereignisses",
+    "image": "images/nervous.png",
+    "x": -50,
+    "y": 65
+  },
+  {
+    "id": "nostalgic",
+    "title": "Nostalgic",
+    "title_de": "Nostalgisch",
+    "description": "a sentimental longing for the happiness felt in former place, time or situation",
+    "description_de": "eine sentimentale Sehnsucht nach dem Glück an einem früheren Ort, zu einer früheren Zeit oder in einer früheren Lage",
+    "image": "images/nostalgic.png",
+    "x": 20,
+    "y": -25
+  },
+  {
+    "id": "numb",
+    "title": "Numb",
+    "title_de": "Taub",
+    "description": "dampening or loss of sensitivity to feelings, with a hint of negative mood",
+    "description_de": "Abdämpfung oder Verlust der Empfindsamkeit für Gefühle, mit einem Hauch negativer Stimmung",
+    "image": "images/numb.png",
+    "x": -35,
+    "y": -80
+  },
+  {
+    "id": "obsessed",
+    "title": "Obsessed",
+    "title_de": "Besessen",
+    "description": "preoccupied or haunted by an idea or interest",
+    "description_de": "von einem Gedanken oder Interesse eingenommen oder verfolgt",
+    "image": "images/obsessed.png",
+    "x": -25,
+    "y": 60
+  },
+  {
+    "id": "ok",
+    "title": "Ok",
+    "title_de": "Okay",
+    "description": "an understated feeling of wellbeing that is satisfactory but not exceptional or intense",
+    "description_de": "ein unaufdringliches Gefühl des Wohlbefindens, das zufriedenstellend, aber nicht außergewöhnlich oder intensiv ist",
+    "image": "images/ok.png",
+    "x": 30,
+    "y": -15
+  },
+  {
+    "id": "optimistic",
+    "title": "Optimistic",
+    "title_de": "Optimistisch",
+    "description": "hopeful and confident about the future",
+    "description_de": "hoffnungsvoll und zuversichtlich für die Zukunft",
+    "image": "images/optimistic.png",
+    "x": 75,
+    "y": 40
+  },
+  {
+    "id": "overjoyed",
+    "title": "Overjoyed",
+    "title_de": "Überglücklich",
+    "description": "delighted, intensely happy",
+    "description_de": "entzückt, intensiv glücklich",
+    "image": "images/overjoyed.png",
+    "x": 90,
+    "y": 80
+  },
+  {
+    "id": "overwhelmed",
+    "title": "Overwhelmed",
+    "title_de": "Überwältigt",
+    "description": "feeling like you have been taken over by strong feelings",
+    "description_de": "das Gefühl, von starken Gefühlen eingenommen worden zu sein",
+    "image": "images/overwhelmed.png",
+    "x": -70,
+    "y": 50
+  },
+  {
+    "id": "painful",
+    "title": "Painful",
+    "title_de": "Schmerzhaft",
+    "description": "experiencing distress or feeling hurt",
+    "description_de": "Kummer erleben oder sich verletzt fühlen",
+    "image": "images/painful.png",
+    "x": -80,
+    "y": -20
+  },
+  {
+    "id": "panicked",
+    "title": "Panicked",
+    "title_de": "In Panik",
+    "description": "feeling frantic and overcome by fear",
+    "description_de": "hektisch und von Angst überwältigt",
+    "image": "images/panicked.png",
+    "x": -85,
+    "y": 90
+  },
+  {
+    "id": "passionate",
+    "title": "Passionate",
+    "title_de": "Leidenschaftlich",
+    "description": "feeling intense engagement and commitment to someone or something",
+    "description_de": "intensives Engagement und Hingabe an jemanden oder etwas spüren",
+    "image": "images/passionate.png",
+    "x": 80,
+    "y": 75
+  },
+  {
+    "id": "pathetic",
+    "title": "Pathetic",
+    "title_de": "Erbärmlich",
+    "description": "feeling miserably inadequate",
+    "description_de": "sich jämmerlich unzulänglich fühlen",
+    "image": "images/pathetic.png",
+    "x": -70,
+    "y": -50
+  },
+  {
+    "id": "peaceful",
+    "title": "Peaceful",
+    "title_de": "Friedlich",
+    "description": "quiet and calm; free from disturbance",
+    "description_de": "still und ruhig; ungestört",
+    "image": "images/peaceful.png",
+    "x": 70,
+    "y": -75
+  },
+  {
+    "id": "peeved",
+    "title": "Peeved",
+    "title_de": "Verschnupft",
+    "description": "slightly irritated about something",
+    "description_de": "über etwas leicht gereizt",
+    "image": "images/peeved.png",
+    "x": -40,
+    "y": 25
+  },
+  {
+    "id": "pensive",
+    "title": "Pensive",
+    "title_de": "Tief in Gedanken",
+    "description": "engaged in reflection, deep or serious thought",
+    "description_de": "in Nachdenken, tiefe oder ernste Überlegungen vertieft",
+    "image": "images/pensive.png",
+    "x": 5,
+    "y": -30
+  },
+  {
+    "id": "pessimistic",
+    "title": "Pessimistic",
+    "title_de": "Pessimistisch",
+    "description": "having a negative outlook and expecting the worst to happen",
+    "description_de": "eine negative Sicht haben und das Schlimmste erwarten",
+    "image": "images/pessimistic.png",
+    "x": -65,
+    "y": -30
+  },
+  {
+    "id": "pissed",
+    "title": "Pissed",
+    "title_de": "Angepisst",
+    "description": "very angry or annoyed",
+    "description_de": "sehr wütend oder genervt",
+    "image": "images/pissed.png",
+    "x": -75,
+    "y": 70
+  },
+  {
+    "id": "playful",
+    "title": "Playful",
+    "title_de": "Verspielt",
+    "description": "feeling happy and lighthearted",
+    "description_de": "sich fröhlich und unbeschwert fühlen",
+    "image": "images/playful.png",
+    "x": 75,
+    "y": 65
+  },
+  {
+    "id": "pleasant",
+    "title": "Pleasant",
+    "title_de": "Angenehm",
+    "description": "feeling mostly positive",
+    "description_de": "sich überwiegend positiv fühlen",
+    "image": "images/pleasant.png",
+    "x": 65,
+    "y": 10
+  },
+  {
+    "id": "pleased",
+    "title": "Pleased",
+    "title_de": "Erfreut",
+    "description": "feeling content and happy about a particular situation or person",
+    "description_de": "zufrieden und glücklich über eine bestimmte Lage oder Person",
+    "image": "images/pleased.png",
+    "x": 70,
+    "y": 20
+  },
+  {
+    "id": "poised",
+    "title": "Poised",
+    "title_de": "Gefasst",
+    "description": "feeling composed and self-confident",
+    "description_de": "sich ruhig und selbstsicher fühlen",
+    "image": "images/poised.png",
+    "x": 65,
+    "y": -15
+  },
+  {
+    "id": "poopy",
+    "title": "Poopy",
+    "title_de": "Mies",
+    "description": "a casual way to describe feeling unpleasant or unwell",
+    "description_de": "eine lockere Art zu sagen, dass man sich unangenehm oder unwohl fühlt",
+    "image": "images/poopy.png",
+    "x": -50,
+    "y": -45
+  },
+  {
+    "id": "present",
+    "title": "Present",
+    "title_de": "Gegenwärtig",
+    "description": "being fully aware of the moment and free of internal noise",
+    "description_de": "sich des Augenblicks voll bewusst und frei von innerem Lärm",
+    "image": "images/present.png",
+    "x": 55,
+    "y": -20
+  },
+  {
+    "id": "pressured",
+    "title": "Pressured",
+    "title_de": "Unter Druck",
+    "description": "feeling as if an important outcome depends on you",
+    "description_de": "das Gefühl, als hinge ein wichtiges Ergebnis von dir ab",
+    "image": "images/pressured.png",
+    "x": -55,
+    "y": 55
+  },
+  {
+    "id": "productive",
+    "title": "Productive",
+    "title_de": "Produktiv",
+    "description": "feeling like you are accomplishing your tasks or achieving your goals",
+    "description_de": "das Gefühl, Aufgaben zu erledigen oder Ziele zu erreichen",
+    "image": "images/productive.png",
+    "x": 70,
+    "y": 55
+  },
+  {
+    "id": "protective",
+    "title": "Protective",
+    "title_de": "Beschützend",
+    "description": "feeling the need to keep someone or something safe from harm",
+    "description_de": "das Bedürfnis spüren, jemanden oder etwas vor Schaden zu bewahren",
+    "image": "images/protective.png",
+    "x": 45,
+    "y": 40
+  },
+  {
+    "id": "proud",
+    "title": "Proud",
+    "title_de": "Stolz",
+    "description": "pleased with your own achievements or those of someone close to you",
+    "description_de": "erfreut über eigene Leistungen oder die von jemandem, der dir nahesteht",
+    "image": "images/proud.png",
+    "x": 80,
+    "y": 45
+  },
+  {
+    "id": "refreshed",
+    "title": "Refreshed",
+    "title_de": "Erfrischt",
+    "description": "feeling renewed, rested, and like your strength is restored",
+    "description_de": "sich erneuert, ausgeruht und wie neu gestärkt fühlen",
+    "image": "images/refreshed.png",
+    "x": 70,
+    "y": -10
+  },
+  {
+    "id": "regretful",
+    "title": "Regretful",
+    "title_de": "Reumütig",
+    "description": "feeling bad when you do something that you wish you hadn't",
+    "description_de": "sich schlecht fühlen, wenn du etwas tust, das du ungeschehen machen möchtest",
+    "image": "images/regretful.png",
+    "x": -60,
+    "y": -25
+  },
+  {
+    "id": "reinvigorated",
+    "title": "Reinvigorated",
+    "title_de": "Neu belebt",
+    "description": "feeling renewed energy",
+    "description_de": "neue Energie spüren",
+    "image": "images/reinvigorated.png",
+    "x": 75,
+    "y": 75
+  },
+  {
+    "id": "rejected",
+    "title": "Rejected",
+    "title_de": "Abgewiesen",
+    "description": "feeling not wanted or accepted",
+    "description_de": "sich ungewollt oder nicht angenommen fühlen",
+    "image": "images/rejected.png",
+    "x": -80,
+    "y": -30
+  },
+  {
+    "id": "rejuvenated",
+    "title": "Rejuvenated",
+    "title_de": "Verjüngt",
+    "description": "feeling revitalized, like your strength and energy are fully restored",
+    "description_de": "sich vitalisiert fühlen, als seien Kraft und Energie vollständig wiederhergestellt",
+    "image": "images/rejuvenated.png",
+    "x": 80,
+    "y": 35
+  },
+  {
+    "id": "relaxed",
+    "title": "Relaxed",
+    "title_de": "Entspannt",
+    "description": "feeling casual and restful in body and mind",
+    "description_de": "an Körper und Geist locker und erholt",
+    "image": "images/relaxed.png",
+    "x": 65,
+    "y": -65
+  },
+  {
+    "id": "relieved",
+    "title": "Relieved",
+    "title_de": "Erleichtert",
+    "description": "feeling at ease after an unpleasant feeling goes away",
+    "description_de": "nach dem Abklingen eines unangenehmen Gefühls wieder ruhig",
+    "image": "images/relieved.png",
+    "x": 60,
+    "y": -35
+  },
+  {
+    "id": "remorseful",
+    "title": "Remorseful",
+    "title_de": "Reuevoll",
+    "description": "feeling sorry about something wrong you have done",
+    "description_de": "etwas Unrechtes, das du getan hast, bedauern",
+    "image": "images/remorseful.png",
+    "x": -70,
+    "y": -30
+  },
+  {
+    "id": "repulsed",
+    "title": "Repulsed",
+    "title_de": "Abgestoßen",
+    "description": "nauseated by someone or something",
+    "description_de": "von jemandem oder etwas angewidert",
+    "image": "images/repulsed.png",
+    "x": -85,
+    "y": 30
+  },
+  {
+    "id": "resentful",
+    "title": "Resentful",
+    "title_de": "Grollend",
+    "description": "feeling bitter or angry about something you think is unfair",
+    "description_de": "verbittert oder wütend über etwas, das du für unfair hältst",
+    "image": "images/resentful.png",
+    "x": -75,
+    "y": 40
+  },
+  {
+    "id": "resigned",
+    "title": "Resigned",
+    "title_de": "Resigniert",
+    "description": "accepting something unpleasant that one does not have control over",
+    "description_de": "etwas Unangenehmes hinnehmen, über das man keine Kontrolle hat",
+    "image": "images/resigned.png",
+    "x": -45,
+    "y": -65
+  },
+  {
+    "id": "respected",
+    "title": "Respected",
+    "title_de": "Geachtet",
+    "description": "feeling like people think highly of you",
+    "description_de": "das Gefühl, dass andere eine hohe Meinung von dir haben",
+    "image": "images/respected.png",
+    "x": 75,
+    "y": 10
+  },
+  {
+    "id": "restless",
+    "title": "Restless",
+    "title_de": "Ruhelos",
+    "description": "unable to relax due to anxiety or boredom",
+    "description_de": "aus Unruhe oder Langeweile nicht entspannen können",
+    "image": "images/restless.png",
+    "x": -35,
+    "y": 65
+  },
+  {
+    "id": "reverent",
+    "title": "Reverent",
+    "title_de": "Ehrfürchtig",
+    "description": "solemn respect of a spiritual nature",
+    "description_de": "feierliche Achtung geistiger Art",
+    "image": "images/reverent.png",
+    "x": 55,
+    "y": -45
+  },
+  {
+    "id": "romantic",
+    "title": "Romantic",
+    "title_de": "Romantisch",
+    "description": "having the desire to express affection and connection with someone in a special way",
+    "description_de": "den Wunsch haben, Zuneigung und Verbundenheit mit jemandem auf besondere Weise auszudrücken",
+    "image": "images/romantic.png",
+    "x": 85,
+    "y": 25
+  },
+  {
+    "id": "rushed",
+    "title": "Rushed",
+    "title_de": "Gehetzt",
+    "description": "feeling pressured to move or do something quickly",
+    "description_de": "unter Druck, sich zu bewegen oder etwas schnell zu erledigen",
+    "image": "images/rushed.png",
+    "x": -45,
+    "y": 75
+  },
+  {
+    "id": "sad",
+    "title": "Sad",
+    "title_de": "Traurig",
+    "description": "feeling unhappy about something",
+    "description_de": "über etwas unglücklich sein",
+    "image": "images/sad.png",
+    "x": -65,
+    "y": -60
+  },
+  {
+    "id": "safe",
+    "title": "Safe",
+    "title_de": "Sicher",
+    "description": "feeling protected from danger",
+    "description_de": "vor Gefahr geschützt fühlen",
+    "image": "images/safe.png",
+    "x": 65,
+    "y": -30
+  },
+  {
+    "id": "satisfied",
+    "title": "Satisfied",
+    "title_de": "Zufrieden",
+    "description": "pleased with what you have or with something you did",
+    "description_de": "erfreut über das, was du hast oder getan hast",
+    "image": "images/satisfied.png",
+    "x": 75,
+    "y": -15
+  },
+  {
+    "id": "scared",
+    "title": "Scared",
+    "title_de": "Verängstigt",
+    "description": "perceiving threat or danger, whether physical or physiological",
+    "description_de": "Bedrohung oder Gefahr wahrnehmen, körperlich oder seelisch",
+    "image": "images/scared.png",
+    "x": -75,
+    "y": 70
+  },
+  {
+    "id": "scorn",
+    "title": "Scorn",
+    "title_de": "Hohn",
+    "description": "feeling that someone or something is worthless or despicable",
+    "description_de": "das Gefühl, jemand oder etwas sei wertlos oder verabscheuungswürdig",
+    "image": "images/scorn.png",
+    "x": -80,
+    "y": 35
+  },
+  {
+    "id": "secure",
+    "title": "Secure",
+    "title_de": "Geborgen",
+    "description": "feeling safe and protected",
+    "description_de": "sich sicher und geschützt fühlen",
+    "image": "images/secure.png",
+    "x": 60,
+    "y": -25
+  },
+  {
+    "id": "sensual",
+    "title": "Sensual",
+    "title_de": "Sinnlich",
+    "description": "feeling open to touch and sensory experience that brings physical pleasure",
+    "description_de": "offen für Berührung und sinnliche Erfahrung, die körperliche Lust bringt",
+    "image": "images/sensual.png",
+    "x": 80,
+    "y": 15
+  },
+  {
+    "id": "serene",
+    "title": "Serene",
+    "title_de": "Gelassen",
+    "description": "calm and peaceful; untroubled",
+    "description_de": "ruhig und friedlich; ungetrübt",
+    "image": "images/serene.png",
+    "x": 70,
+    "y": -70
+  },
+  {
+    "id": "shocked",
+    "title": "Shocked",
+    "title_de": "Schockiert",
+    "description": "experiencing extreme horror, disgust, and surprise",
+    "description_de": "extremen Schrecken, Ekel und Überraschung erleben",
+    "image": "images/shocked.png",
+    "x": -65,
+    "y": 85
+  },
+  {
+    "id": "silly",
+    "title": "Silly",
+    "title_de": "Albern",
+    "description": "feeling a bit foolish",
+    "description_de": "sich ein wenig töricht fühlen",
+    "image": "images/silly.png",
+    "x": 65,
+    "y": 65
+  },
+  {
+    "id": "solemn",
+    "title": "Solemn",
+    "title_de": "Feierlich",
+    "description": "feeling serious with a tinge of sadness",
+    "description_de": "ernst gestimmt mit einem Hauch von Traurigkeit",
+    "image": "images/solemn.png",
+    "x": -25,
+    "y": -40
+  },
+  {
+    "id": "sorrowful",
+    "title": "Sorrowful",
+    "title_de": "Kummervoll",
+    "description": "full of intense sadness",
+    "description_de": "voller tiefer Traurigkeit",
+    "image": "images/sorrowful.png",
+    "x": -80,
+    "y": -65
+  },
+  {
+    "id": "spent",
+    "title": "Spent",
+    "title_de": "Ausgelaugt",
+    "description": "feeling extremely exhausted, both in body and mind",
+    "description_de": "an Körper und Geist extrem erschöpft",
+    "image": "images/spent.png",
+    "x": -45,
+    "y": -90
+  },
+  {
+    "id": "spiteful",
+    "title": "Spiteful",
+    "title_de": "Gehässig",
+    "description": "a desire to infuriate someone to get back at them",
+    "description_de": "der Wunsch, jemanden in Rage zu bringen, um es ihm heimzuzahlen",
+    "image": "images/spiteful.png",
+    "x": -75,
+    "y": 50
+  },
+  {
+    "id": "stable",
+    "title": "Stable",
+    "title_de": "Stabil",
+    "description": "having the sense you are in control and not easily upset or disturbed",
+    "description_de": "das Gefühl, die Kontrolle zu haben und nicht leicht aus der Fassung zu bringen zu sein",
+    "image": "images/stable.png",
+    "x": 55,
+    "y": -30
+  },
+  {
+    "id": "startled",
+    "title": "Startled",
+    "title_de": "Aufgeschreckt",
+    "description": "move or jump suddenly with surprise or alarm",
+    "description_de": "vor Überraschung oder Schreck plötzlich zusammenzucken oder aufspringen",
+    "image": "images/startled.png",
+    "x": -20,
+    "y": 85
+  },
+  {
+    "id": "stoked",
+    "title": "Stoked",
+    "title_de": "Feuer und Flamme",
+    "description": "feeling excited or pleased about something",
+    "description_de": "aufgeregt oder erfreut über etwas",
+    "image": "images/stoked.png",
+    "x": 80,
+    "y": 80
+  },
+  {
+    "id": "strained",
+    "title": "Strained",
+    "title_de": "Angespannt",
+    "description": "tension from engaging in extreme effort",
+    "description_de": "Spannung durch extreme Anstrengung",
+    "image": "images/strained.png",
+    "x": -55,
+    "y": 45
+  },
+  {
+    "id": "stressed",
+    "title": "Stressed",
+    "title_de": "Gestresst",
+    "description": "strained mentally or emotionally from too many demands and not enough resources",
+    "description_de": "geistig oder seelisch angespannt durch zu viele Anforderungen und zu wenig Ressourcen",
+    "image": "images/stressed.png",
+    "x": -65,
+    "y": 65
+  },
+  {
+    "id": "stuck",
+    "title": "Stuck",
+    "title_de": "Feststeckend",
+    "description": "feeling trapped, blocked, or unable to make progress in a situation or relationship",
+    "description_de": "sich gefangen, blockiert oder in einer Situation oder Beziehung ohne Fortschritt fühlen",
+    "image": "images/stuck.png",
+    "x": -55,
+    "y": -35
+  },
+  {
+    "id": "stunned",
+    "title": "Stunned",
+    "title_de": "Fassungslos",
+    "description": "feeling confused or astounded by an event",
+    "description_de": "von einem Ereignis verwirrt oder verblüfft",
+    "image": "images/stunned.png",
+    "x": -20,
+    "y": 40
+  },
+  {
+    "id": "successful",
+    "title": "Successful",
+    "title_de": "Erfolgreich",
+    "description": "feeling like you've achieved something important to you",
+    "description_de": "das Gefühl, etwas für dich Wichtiges erreicht zu haben",
+    "image": "images/successful.png",
+    "x": 85,
+    "y": 45
+  },
+  {
+    "id": "suffocated",
+    "title": "Suffocated",
+    "title_de": "Erstickend",
+    "description": "feeling trapped or oppressed, as if you cannot breathe",
+    "description_de": "sich eingeengt oder unterdrückt fühlen, als bekämst du keine Luft",
+    "image": "images/suffocated.png",
+    "x": -80,
+    "y": 30
+  },
+  {
+    "id": "sullen",
+    "title": "Sullen",
+    "title_de": "Schmollend",
+    "description": "silently expressing a bad mood",
+    "description_de": "schweigend schlechte Laune zum Ausdruck bringen",
+    "image": "images/sullen.png",
+    "x": -50,
+    "y": -45
+  },
+  {
+    "id": "supported",
+    "title": "Supported",
+    "title_de": "Unterstützt",
+    "description": "feeling like someone is there for you",
+    "description_de": "das Gefühl, dass jemand für dich da ist",
+    "image": "images/supported.png",
+    "x": 75,
+    "y": 5
+  },
+  {
+    "id": "surprised",
+    "title": "Surprised",
+    "title_de": "Überrascht",
+    "description": "caught off guard by something unexpected or unusual",
+    "description_de": "von etwas Unerwartetem oder Ungewöhnlichem auf dem falschen Fuß erwischt",
+    "image": "images/surprised.png",
+    "x": 20,
+    "y": 75
+  },
+  {
+    "id": "sympathetic",
+    "title": "Sympathetic",
+    "title_de": "Mitfühlend",
+    "description": "feeling sorry or sorrowful for someone else",
+    "description_de": "Mitleid oder Kummer mit jemand anderem empfinden",
+    "image": "images/sympathetic.png",
+    "x": 35,
+    "y": -15
+  },
+  {
+    "id": "taken_aback",
+    "title": "Taken aback",
+    "title_de": "Vor den Kopf gestoßen",
+    "description": "being surprised by something unpleasant or offensive",
+    "description_de": "über etwas Unangenehmes oder Kränkendes überrascht sein",
+    "image": "images/taken_aback.png",
+    "x": -40,
+    "y": 45
+  },
+  {
+    "id": "talkative",
+    "title": "Talkative",
+    "title_de": "Redelustig",
+    "description": "having the desire to express thoughts and opinions in a conversation",
+    "description_de": "den Wunsch haben, Gedanken und Meinungen in einem Gespräch zu äußern",
+    "image": "images/talkative.png",
+    "x": 50,
+    "y": 65
+  },
+  {
+    "id": "tenderness",
+    "title": "Tenderness",
+    "title_de": "Zärtlichkeit",
+    "description": "feeling gentle and kind toward someone",
+    "description_de": "sich sanft und freundlich gegenüber jemandem fühlen",
+    "image": "images/tenderness.png",
+    "x": 75,
+    "y": -20
+  },
+  {
+    "id": "tense",
+    "title": "Tense",
+    "title_de": "Angespannt",
+    "description": "unable to relax",
+    "description_de": "nicht entspannen können",
+    "image": "images/tense.png",
+    "x": -50,
+    "y": 60
+  },
+  {
+    "id": "terrified",
+    "title": "Terrified",
+    "title_de": "Todesängstlich",
+    "description": "consumed by fear",
+    "description_de": "von Angst verzehrt",
+    "image": "images/terrified.png",
+    "x": -90,
+    "y": 85
+  },
+  {
+    "id": "thankful",
+    "title": "Thankful",
+    "title_de": "Dankbar",
+    "description": "feeling pleased or appreciative",
+    "description_de": "sich erfreut oder anerkennend fühlen",
+    "image": "images/thankful.png",
+    "x": 75,
+    "y": 15
+  },
+  {
+    "id": "thoughtful",
+    "title": "Thoughtful",
+    "title_de": "Rücksichtsvoll",
+    "description": "being considerate or reflective about a situation (past, present, or future), oneself, or others",
+    "description_de": "bedacht oder nachdenklich über eine Lage (Vergangenheit, Gegenwart oder Zukunft), sich selbst oder andere",
+    "image": "images/thoughtful.png",
+    "x": 35,
+    "y": -25
+  },
+  {
+    "id": "thrilled",
+    "title": "Thrilled",
+    "title_de": "Überglücklich aufgeregt",
+    "description": "feeling very excited all of a sudden",
+    "description_de": "plötzlich sehr aufgeregt und begeistert sein",
+    "image": "images/thrilled.png",
+    "x": 85,
+    "y": 85
+  },
+  {
+    "id": "tired",
+    "title": "Tired",
+    "title_de": "Müde",
+    "description": "feeling like you need to rest",
+    "description_de": "das Gefühl, ausruhen zu müssen",
+    "image": "images/tired.png",
+    "x": -20,
+    "y": -80
+  },
+  {
+    "id": "touched",
+    "title": "Touched",
+    "title_de": "Berührt",
+    "description": "being emotionally stirred or moved",
+    "description_de": "emotional bewegt oder gerührt",
+    "image": "images/touched.png",
+    "x": 60,
+    "y": 10
+  },
+  {
+    "id": "tranquil",
+    "title": "Tranquil",
+    "title_de": "Ruhig",
+    "description": "peaceful, free from tension",
+    "description_de": "friedlich, frei von Anspannung",
+    "image": "images/tranquil.png",
+    "x": 65,
+    "y": -75
+  },
+  {
+    "id": "trapped",
+    "title": "Trapped",
+    "title_de": "Gefangen",
+    "description": "feeling like there's no way out",
+    "description_de": "das Gefühl, es gäbe keinen Ausweg",
+    "image": "images/trapped.png",
+    "x": -80,
+    "y": 25
+  },
+  {
+    "id": "triggered",
+    "title": "Triggered",
+    "title_de": "Getriggert",
+    "description": "feeling set off or activated by something",
+    "description_de": "durch etwas ausgelöst oder aktiviert",
+    "image": "images/triggered.png",
+    "x": -70,
+    "y": 75
+  },
+  {
+    "id": "troubled",
+    "title": "Troubled",
+    "title_de": "Beunruhigt",
+    "description": "feeling worried about a problem or conflict",
+    "description_de": "besorgt über ein Problem oder einen Konflikt",
+    "image": "images/troubled.png",
+    "x": -55,
+    "y": 30
+  },
+  {
+    "id": "turned_off",
+    "title": "Turned off",
+    "title_de": "Abgetörnt",
+    "description": "shutting down interest in someone because they have done something unacceptable",
+    "description_de": "das Interesse an jemandem abschalten, weil er etwas Inakzeptables getan hat",
+    "image": "images/turned_off.png",
+    "x": -55,
+    "y": -15
+  },
+  {
+    "id": "unappreciated",
+    "title": "Unappreciated",
+    "title_de": "Nicht gewürdigt",
+    "description": "not being given thanks or gratitude you think you deserve",
+    "description_de": "nicht den Dank oder die Anerkennung bekommen, die du verdienst",
+    "image": "images/unappreciated.png",
+    "x": -65,
+    "y": -25
+  },
+  {
+    "id": "unbothered",
+    "title": "Unbothered",
+    "title_de": "Unbeirrt",
+    "description": "the sense you can manage your emotions in the midst of challenges and won't be thrown off by the events around you",
+    "description_de": "das Gefühl, inmitten von Herausforderungen deine Gefühle steuern zu können und dich von Ereignissen um dich herum nicht aus der Bahn werfen zu lassen",
+    "image": "images/unbothered.png",
+    "x": 45,
+    "y": -45
+  },
+  {
+    "id": "uncertain",
+    "title": "Uncertain",
+    "title_de": "Unsicher",
+    "description": "lack of clarity or confidence about something",
+    "description_de": "Mangel an Klarheit oder Zuversicht in Bezug auf etwas",
+    "image": "images/uncertain.png",
+    "x": -30,
+    "y": 10
+  },
+  {
+    "id": "uncomfortable",
+    "title": "Uncomfortable",
+    "title_de": "Unwohl",
+    "description": "feeling of unease related to uncertainty",
+    "description_de": "Gefühl von Unbehagen im Zusammenhang mit Unsicherheit",
+    "image": "images/uncomfortable.png",
+    "x": -45,
+    "y": 15
+  },
+  {
+    "id": "understood",
+    "title": "Understood",
+    "title_de": "Verstanden",
+    "description": "feeling that someone gets you",
+    "description_de": "das Gefühl, dass jemand dich begreift",
+    "image": "images/understood.png",
+    "x": 75,
+    "y": 5
+  },
+  {
+    "id": "undervalued",
+    "title": "Undervalued",
+    "title_de": "Unterbewertet",
+    "description": "feeling not being appreciated enough",
+    "description_de": "das Gefühl, nicht genug geschätzt zu werden",
+    "image": "images/undervalued.png",
+    "x": -65,
+    "y": -30
+  },
+  {
+    "id": "uneasy",
+    "title": "Uneasy",
+    "title_de": "Unbehaglich",
+    "description": "vague sense that something is wrong",
+    "description_de": "vages Gefühl, dass etwas nicht stimmt",
+    "image": "images/uneasy.png",
+    "x": -40,
+    "y": 35
+  },
+  {
+    "id": "unhappy",
+    "title": "Unhappy",
+    "title_de": "Unglücklich",
+    "description": "generalized feeling of unpleasantness or displeasure with someone/something, often in combination with disappointment or sadness",
+    "description_de": "allgemeines Gefühl des Unangenehmen oder Missfallens gegenüber jemandem/etwas, oft verbunden mit Enttäuschung oder Traurigkeit",
+    "image": "images/unhappy.png",
+    "x": -60,
+    "y": -45
+  },
+  {
+    "id": "unmotivated",
+    "title": "Unmotivated",
+    "title_de": "Unmotiviert",
+    "description": "lacking drive or enthusiasm for something, particularly work or study",
+    "description_de": "ohne Antrieb oder Begeisterung für etwas, besonders bei Arbeit oder Studium",
+    "image": "images/unmotivated.png",
+    "x": -25,
+    "y": -75
+  },
+  {
+    "id": "unseen",
+    "title": "Unseen",
+    "title_de": "Unsichtbar",
+    "description": "feeling not noticed or invisible to others",
+    "description_de": "sich von anderen nicht bemerkt oder unsichtbar fühlen",
+    "image": "images/unseen.png",
+    "x": -60,
+    "y": -50
+  },
+  {
+    "id": "unstable",
+    "title": "Unstable",
+    "title_de": "Instabil",
+    "description": "feeling unbalanced and unsteady",
+    "description_de": "sich unausgeglichen und unsicher fühlen",
+    "image": "images/unstable.png",
+    "x": -50,
+    "y": 40
+  },
+  {
+    "id": "upbeat",
+    "title": "Upbeat",
+    "title_de": "Beschwingt",
+    "description": "feeling high energy and bubbly",
+    "description_de": "voller Energie und sprühend",
+    "image": "images/upbeat.png",
+    "x": 75,
+    "y": 75
+  },
+  {
+    "id": "upset",
+    "title": "Upset",
+    "title_de": "Aufgebracht",
+    "description": "feeling disturbed or agitated",
+    "description_de": "sich gestört oder aufgewühlt fühlen",
+    "image": "images/upset.png",
+    "x": -65,
+    "y": 55
+  },
+  {
+    "id": "validated",
+    "title": "Validated",
+    "title_de": "Bestätigt",
+    "description": "feeling you are seen and accepted",
+    "description_de": "das Gefühl, gesehen und angenommen zu werden",
+    "image": "images/validated.png",
+    "x": 75,
+    "y": 10
+  },
+  {
+    "id": "valued",
+    "title": "Valued",
+    "title_de": "Geschätzt",
+    "description": "feeling like you matter",
+    "description_de": "das Gefühl, dass du zählst",
+    "image": "images/valued.png",
+    "x": 80,
+    "y": 15
+  },
+  {
+    "id": "vengeful",
+    "title": "Vengeful",
+    "title_de": "Rachsüchtig",
+    "description": "a desire to harm someone because of a perceived injustice",
+    "description_de": "der Wunsch, jemandem wegen einer wahrgenommenen Ungerechtigkeit zu schaden",
+    "image": "images/vengeful.png",
+    "x": -80,
+    "y": 60
+  },
+  {
+    "id": "vulnerable",
+    "title": "Vulnerable",
+    "title_de": "Verletzlich",
+    "description": "feeling like you could easily be emotionally or mentally hurt",
+    "description_de": "das Gefühl, seelisch oder geistig leicht verletzt werden zu können",
+    "image": "images/vulnerable.png",
+    "x": -45,
+    "y": -15
+  },
+  {
+    "id": "weary",
+    "title": "Weary",
+    "title_de": "Ermattet",
+    "description": "tired, lacking spirit and strength to push forward",
+    "description_de": "müde, ohne Kraft und Mut, weiterzugehen",
+    "image": "images/weary.png",
+    "x": -50,
+    "y": -80
+  },
+  {
+    "id": "welp",
+    "title": "Welp",
+    "title_de": "Tja",
+    "description": "a casual way to describe feeling disappointed with resigned acceptance",
+    "description_de": "eine lockere Art, enttäuschte, ergebene Fügung zu beschreiben",
+    "image": "images/welp.png",
+    "x": -30,
+    "y": -50
+  },
+  {
+    "id": "whole",
+    "title": "Whole",
+    "title_de": "Ganz",
+    "description": "feeling inner fullness and a sense of wellbeing",
+    "description_de": "innere Fülle und ein Gefühl des Wohlbefindens spüren",
+    "image": "images/whole.png",
+    "x": 85,
+    "y": -10
+  },
+  {
+    "id": "wishful",
+    "title": "Wishful",
+    "title_de": "Wunschvoll",
+    "description": "having or showing a wish, longing",
+    "description_de": "einen Wunsch oder eine Sehnsucht hegen oder zeigen",
+    "image": "images/wishful.png",
+    "x": 25,
+    "y": -10
+  },
+  {
+    "id": "wistful",
+    "title": "Wistful",
+    "title_de": "Wehmütig",
+    "description": "desire, with a trace of sadness",
+    "description_de": "Verlangen mit einer Spur von Traurigkeit",
+    "image": "images/wistful.png",
+    "x": -15,
+    "y": -40
+  },
+  {
+    "id": "worried",
+    "title": "Worried",
+    "title_de": "Besorgt",
+    "description": "troubled about actual or potential problems",
+    "description_de": "beunruhigt wegen tatsächlicher oder möglicher Probleme",
+    "image": "images/worried.png",
+    "x": -55,
+    "y": 45
+  },
+  {
+    "id": "worthless",
+    "title": "Worthless",
+    "title_de": "Wertlos",
+    "description": "feeling you have no real value and are not deserving",
+    "description_de": "das Gefühl, keinen echten Wert zu haben und nichts zu verdienen",
+    "image": "images/worthless.png",
+    "x": -85,
+    "y": -65
+  },
+  {
+    "id": "zen",
+    "title": "Zen",
+    "title_de": "Zen",
+    "description": "a casual way to describe the feeling of being fully present and calm",
+    "description_de": "eine lockere Art zu beschreiben, voll gegenwärtig und ruhig zu sein",
+    "image": "images/zen.png",
+    "x": 75,
+    "y": -75
+  }
+]
